@@ -3127,6 +3127,13 @@
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1"
     },
+    "url:6852b0c2f6764cdd54ca8d43d88cf87ce6d73ea21323017a9b09f1d3d5d781d1": {
+      "article_id": "hugging-face-0f9d6495",
+      "first_seen_at": "2026-11-30T13:51:42.738433Z",
+      "published_at": "2026-11-30T11:16:32Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
+    },
     "url:689d78c6e007ab8e2c4f1996bb4d798c0801548871029acd469c087e5a6afc90": {
       "article_id": "hugging-face-163fdca5",
       "first_seen_at": "2026-09-22T18:58:12.681575Z",

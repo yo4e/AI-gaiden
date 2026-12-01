@@ -238,6 +238,13 @@
       "source": "apple-ml-research",
       "url": "https://machinelearning.apple.com/research/selection-structured-reasoning"
     },
+    "url:08fba4038b5b168c11261bf94972ff2f8c8867d8a616dae347935d5d58852e88": {
+      "article_id": "hugging-face-187a34e6",
+      "first_seen_at": "2026-12-01T05:51:17.913240Z",
+      "published_at": "2026-11-30T13:56:10Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/nvidia/autofa"
+    },
     "url:08ffdb24bebd9aa2ffda2f849b7e7af9dba92daa36ecb3bc96d64f49fd7ead95": {
       "article_id": "openai-news-97df8849",
       "first_seen_at": "2026-09-21T20:00:41.036980Z",
@@ -502,6 +509,13 @@
       "published_at": "2026-08-13T15:52:44Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/accelerating-ma-due-diligence-with-amazon-bedrock-agentcore"
+    },
+    "url:10d2162787d225ebcdd5949b424aae370e3e955f7ede4f8614471f9f15e23718": {
+      "article_id": "hugging-face-a7a78df3",
+      "first_seen_at": "2026-12-01T05:51:17.913240Z",
+      "published_at": "2026-11-30T22:15:02Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
     },
     "url:10ff1b585a39057ba378a0097cca952a32686f2d91acb92c41c59855618bcc41": {
       "article_id": "microsoft-ai-bf5f8b6f",
@@ -1271,6 +1285,13 @@
       "published_at": "2026-11-09T08:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/kuken"
+    },
+    "url:2e598992e77a1b9f2b8c981f98cd892d8973669d6e9d87b6a11298074d1f85a0": {
+      "article_id": "google-ai-c67d6f7d",
+      "first_seen_at": "2026-12-01T05:51:17.913240Z",
+      "published_at": "2026-11-30T15:00:00Z",
+      "source": "google-ai",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
     },
     "url:2e5ff519dea4168bfd3fbf07af16154daa1a34320c1e2185dea81f0ecd518bd7": {
       "article_id": "aws-machine-learning-98385f17",
@@ -2121,6 +2142,13 @@
       "published_at": "2026-09-11T10:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/scaling-storage-one-billion-users-part-one"
+    },
+    "url:47bb3376ffa7931ebf73362251b4a3a2832251fc506837240b16da33cc18409b": {
+      "article_id": "mistral-ai-5259ea34",
+      "first_seen_at": "2026-12-01T05:51:17.913240Z",
+      "published_at": "2026-11-30T12:00:18Z",
+      "source": "mistral-ai",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed"
     },
     "url:485654c1f98a7cdcb6064f6e64d0e23046003494af425773d67115f9624ac235": {
       "article_id": "google-ai-b3d30d4d",
@@ -4875,6 +4903,13 @@
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-typesafe%3D%3D0.0.1a3"
     },
+    "url:a435f3dde9cf1dba2e55951e5b0b173db97d11c9f0f8da78e1f2921b3b8e2df3": {
+      "article_id": "openai-news-8a8245f8",
+      "first_seen_at": "2026-12-01T05:51:17.913240Z",
+      "published_at": "2026-11-30T00:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+    },
     "url:a491aa90d650ab2bf91e0a7d38a72e157edfbef974240c627de775007f1696bc": {
       "article_id": "openai-news-d048b96b",
       "first_seen_at": "2026-11-12T21:51:36.485105Z",
@@ -5230,6 +5265,13 @@
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.6.10"
     },
+    "url:af6f245f558be2b21504846203abc704c0ee00251e198d5b3306d209db619988": {
+      "article_id": "google-ai-fe206685",
+      "first_seen_at": "2026-12-01T05:51:17.913240Z",
+      "published_at": "2026-11-30T17:00:00Z",
+      "source": "google-ai",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan"
+    },
     "url:af92f8b8f091c9ba6921faa9a80364b72df0f71432da38f019ea43fe3de577fa": {
       "article_id": "aws-machine-learning-66b0cab9",
       "first_seen_at": "2026-11-12T11:24:17.722385Z",
@@ -5278,6 +5320,13 @@
       "published_at": "2026-11-23T21:20:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/introducing-shirudo"
+    },
+    "url:b0781d4fb6cfd1395c8efda7836ba852b2ae784d87cc0a2ec74953a5ff2dab4e": {
+      "article_id": "hugging-face-85bac35a",
+      "first_seen_at": "2026-12-01T05:51:17.913240Z",
+      "published_at": "2026-11-30T16:17:39Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/allenai/olmicro"
     },
     "url:b09ddd384e886e5e7c7c97df4fc733aef4481ff3fe83ce65176529e77d20e62e": {
       "article_id": "aws-machine-learning-2f432fb1",
@@ -5881,6 +5930,13 @@
       "source": "mlcommons",
       "url": "https://mlcommons.org/2026/10/dlrmv4-training"
     },
+    "url:c342853d324ffd162b14ad2e77a0fa01f01bc6f58a982a244e76c0e3d36110a1": {
+      "article_id": "openai-news-7ea94a5f",
+      "first_seen_at": "2026-12-01T05:51:17.913240Z",
+      "published_at": "2026-11-30T08:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/business/customer-stories/netomi-2026"
+    },
     "url:c36030c5dc637b1c4cf312aa00f13f1e40702a6c68c4ac4ee6d1f6a1f0aed7bd": {
       "article_id": "langchain-releases-a7ad6a4b",
       "first_seen_at": "2026-11-24T02:16:29.753267Z",
@@ -6370,6 +6426,13 @@
       "source": "google-deepmind",
       "url": "https://deepmind.google/blog/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model"
     },
+    "url:d62724b66bea12e59e6f677bca8c26ae5437d6438c5426a8de82c77b59462693": {
+      "article_id": "github-ai-ml-f403f1fc",
+      "first_seen_at": "2026-12-01T05:51:17.913240Z",
+      "published_at": "2026-11-30T17:30:00Z",
+      "source": "github-ai-ml",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review"
+    },
     "url:d629f41cf4256b4d9e5fdc56b75b6b3bac60d2078a5dbddb938b48004b088ecd": {
       "article_id": "aws-machine-learning-0941301e",
       "first_seen_at": "2026-09-01T18:36:04.461318Z",
@@ -6481,6 +6544,13 @@
       "published_at": "2026-09-11T00:00:00Z",
       "source": "apple-ml-research",
       "url": "https://machinelearning.apple.com/research/simpledesign-protein-codesign"
+    },
+    "url:d8ce1ccdf4ac4fcbf88f2cde6333f722dbb5a1ae2d5179e249bad0231e194705": {
+      "article_id": "hugging-face-9de56b54",
+      "first_seen_at": "2026-12-01T05:51:17.913240Z",
+      "published_at": "2026-11-30T15:10:01Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
     },
     "url:d91fd06de7b8771ee8ad78bbe6c6a0f8795962915436321f9652c6b42b553b9c": {
       "article_id": "openai-news-974cbabe",
@@ -6824,6 +6894,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-tamnoon-built-ai-powered-cloud-security-remediation-with-amazon-bedrock"
     },
+    "url:e3b34c50ac1a4b34e15e1025860c0e252e47d34d00fcb0fd6029cbe5550f875e": {
+      "article_id": "aws-machine-learning-d5d2b2d5",
+      "first_seen_at": "2026-12-01T05:51:17.913240Z",
+      "published_at": "2026-11-30T18:55:54Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai"
+    },
     "url:e3ddd7a65cd3a566e91c60250d01ee8b4672eaf661344d99931e4cbb3eebb307": {
       "article_id": "hugging-face-0f954385",
       "first_seen_at": "2026-08-21T15:50:46.094889Z",
@@ -7075,6 +7152,13 @@
       "published_at": "2026-10-13T16:00:00Z",
       "source": "google-ai",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon"
+    },
+    "url:ed36a6f663ddfbb00cf66c5ea155123e0c362fe627cd1ee28cf1d218f61ef9d1": {
+      "article_id": "openai-news-a721fd93",
+      "first_seen_at": "2026-12-01T05:51:17.913240Z",
+      "published_at": "2026-11-30T00:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
     },
     "url:eda525050cea8fce4b13823379a8b9659ff224375e0356616ea34596cdb17cc5": {
       "article_id": "openai-news-fb0db7db",

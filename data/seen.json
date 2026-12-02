@@ -133,6 +133,13 @@
       "source": "google-ai",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval"
     },
+    "url:0578a492dd719d53474689d402ba623e79d85df83188781961e71fd8f4015862": {
+      "article_id": "openai-news-b3e5ddf1",
+      "first_seen_at": "2026-12-02T13:07:33.923376Z",
+      "published_at": "2026-12-01T16:30:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026"
+    },
     "url:05eeb3dab00fd81284bba0e20db85e14dd413e44629491b30772f23bfddd59ec": {
       "article_id": "aws-machine-learning-b7b45239",
       "first_seen_at": "2026-08-20T04:02:19.864644Z",
@@ -669,6 +676,13 @@
       "published_at": "2026-08-10T16:30:46Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-nops-shipped-finops-agents-75-faster-with-amazon-bedrock-agentcore"
+    },
+    "url:167cc122864d48b1c744ab35a65e8e3c7879add63ac6feb4ffbd9950ca3c9e62": {
+      "article_id": "hugging-face-daad6c28",
+      "first_seen_at": "2026-12-02T13:07:33.923376Z",
+      "published_at": "2026-12-01T15:50:26Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
     },
     "url:16b7810afb00bdc03cf91abd83f9b804b576e5ff42133c9ae8d1a12944f61774": {
       "article_id": "hugging-face-7ae5e625",
@@ -1272,6 +1286,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement"
     },
+    "url:2db87ce377c284289d6b91ec14e2e4e9110e44024476608943f3d3497940c80a": {
+      "article_id": "microsoft-ai-24394d6a",
+      "first_seen_at": "2026-12-02T13:07:33.923376Z",
+      "published_at": "2026-12-01T16:00:00Z",
+      "source": "microsoft-ai",
+      "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training"
+    },
     "url:2dc3df9e1d22fbbde948c3cb6dddbd10751ab35eb525cb6797e797d9f782694e": {
       "article_id": "aws-machine-learning-4a8a536c",
       "first_seen_at": "2026-09-21T20:00:41.036980Z",
@@ -1760,6 +1781,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments"
     },
+    "url:39fe5e8c675cbae7f11876ce41d9b4fc2eaf3cfae57ca10f0936746023322109": {
+      "article_id": "github-ai-ml-e0fe611c",
+      "first_seen_at": "2026-12-02T13:07:33.923376Z",
+      "published_at": "2026-11-30T16:00:00Z",
+      "source": "github-ai-ml",
+      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github"
+    },
     "url:3a256cb3cf2344c6f1c3ca216535c1863c569bb39c991c5e4b2554e3662d658e": {
       "article_id": "aws-machine-learning-b8ec3fd9",
       "first_seen_at": "2026-09-16T18:56:14.102211Z",
@@ -2073,6 +2101,13 @@
       "published_at": "2026-09-16T12:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value"
+    },
+    "url:4429878c784dc5cc2cd1ea664f8280d6f6bcd1125fcd9140752ada7f509dcda7": {
+      "article_id": "hugging-face-bae65734",
+      "first_seen_at": "2026-12-02T13:07:33.923376Z",
+      "published_at": "2026-12-01T15:56:55Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2"
     },
     "url:44555fb737bc2545bd6b3d31cd7e9a4709807d68ede8586899514ba10b54b77d": {
       "first_seen_at": "2026-08-03T03:07:13.737060Z",
@@ -4081,6 +4116,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/bring-more-intelligence-to-everyday-work-with-gpt-6-sol-and-gpt-6-luna-on-amazon-bedrock"
     },
+    "url:86e212725e614ccfd8b5c5386e68fe30067d4200bf643a0ce6f74c860a5dbc9d": {
+      "article_id": "github-ai-ml-d3069ec3",
+      "first_seen_at": "2026-12-02T13:07:33.923376Z",
+      "published_at": "2026-11-30T17:30:00Z",
+      "source": "github-ai-ml",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review"
+    },
     "url:86e51c515335ad9445b885351d642a8115319d21418130ef6e9a36971a7d69fd": {
       "article_id": "langchain-releases-2053faeb",
       "first_seen_at": "2026-11-15T20:25:43.891077Z",
@@ -4192,6 +4234,13 @@
       "published_at": "2026-08-20T00:00:00Z",
       "source": "apple-ml-research",
       "url": "https://machinelearning.apple.com/research/scaling-laws-mixture-pretraining"
+    },
+    "url:8a3a6b050a30c2ccbf1c104c77d183c4f212b6809b09eed49d8569d40b087a90": {
+      "article_id": "google-deepmind-0283f49b",
+      "first_seen_at": "2026-12-02T13:07:33.923376Z",
+      "published_at": "2026-12-01T16:58:29Z",
+      "source": "google-deepmind",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
     },
     "url:8a41e1e41cbecfde0ac247c2f842a85370620b7b356248187e1717ebe7d8c690": {
       "article_id": "aws-machine-learning-f7e6ea11",
@@ -4964,6 +5013,13 @@
       "published_at": "2026-10-15T13:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/teaching-students-to-think-and-learn-through-questions"
+    },
+    "url:a65a484546ff728e74a1be1e4e6abb4b2ea81305ad6e76dc4b027b50543202b2": {
+      "article_id": "google-deepmind-35689629",
+      "first_seen_at": "2026-12-02T13:07:33.923376Z",
+      "published_at": "2026-12-01T17:01:46Z",
+      "source": "google-deepmind",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"
     },
     "url:a6c105c432ecc07f666d5ab8a878cea86cba004c8964d96e5901d795dc2c039c": {
       "article_id": "aws-machine-learning-4ce4369b",
@@ -7375,6 +7431,13 @@
       "published_at": "2026-09-25T15:54:42Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-datacor-built-self-service-rental-analytics-with-amazon-quick-sight"
+    },
+    "url:f4a660aad11ca908181d1a6053e87c0a6f102da7acb0ec9818b47562b1513f81": {
+      "article_id": "mistral-ai-ba3ac349",
+      "first_seen_at": "2026-12-02T13:07:33.923376Z",
+      "published_at": "2026-12-01T12:00:23Z",
+      "source": "mistral-ai",
+      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive"
     },
     "url:f4b333ddf552aaba782a11af3482df1c9c05c8d02e535e87f863a6df22ad0821": {
       "article_id": "apple-ml-research-cc2d66ab",

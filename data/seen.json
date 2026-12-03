@@ -475,6 +475,13 @@
       "source": "google-deepmind",
       "url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory"
     },
+    "url:104bdbc9d9e035c7363d837920708eef5d8dc3141be61d5f271a8636090467d3": {
+      "article_id": "langchain-releases-c37593dd",
+      "first_seen_at": "2026-12-03T17:20:51.951796Z",
+      "published_at": "2026-12-03T16:25:38Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0"
+    },
     "url:10538c022345675d1abd4a83236ec639afd16c383bf12f43a3ea4520388033d1": {
       "article_id": "openai-news-b7feae12",
       "first_seen_at": "2026-09-21T20:00:41.036980Z",
@@ -817,6 +824,13 @@
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3"
     },
+    "url:1ccb733e36ad74d305461c25ebeba9ad4f631a3b42bd1c93b268d2f49c2c7044": {
+      "article_id": "mistral-ai-03fd71a7",
+      "first_seen_at": "2026-12-03T17:20:51.951796Z",
+      "published_at": "2026-12-03T12:00:09Z",
+      "source": "mistral-ai",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics"
+    },
     "url:1cfb6291fa158d05a5bad0e638547e0ff07dabd8e5700299a43b136146616242": {
       "article_id": "openai-news-1a84479d",
       "first_seen_at": "2026-10-20T19:20:01.517723Z",
@@ -879,6 +893,13 @@
       "published_at": "2026-10-27T15:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/retell-ai"
+    },
+    "url:1e64b36b869d8d72f4a236f7fb42e5a23aafe91926bf8e687db3eee8e069fa2d": {
+      "article_id": "openai-news-5574e61e",
+      "first_seen_at": "2026-12-03T17:20:51.951796Z",
+      "published_at": "2026-12-02T01:05:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership"
     },
     "url:1f08b431314013b7175a456038152cef5284350da4be43d8ed0e58d6940d1eb3": {
       "article_id": "github-ai-ml-35157d75",
@@ -2310,6 +2331,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-circle-k-accelerated-devops-incident-triage-to-under-15-minutes-with-amazon-bedrock"
     },
+    "url:4cb875fa8c036c79f5f03afb81396bd8981a55c3ae73fd45c5c9816468601cdb": {
+      "article_id": "openai-news-61b88b49",
+      "first_seen_at": "2026-12-03T17:20:51.951796Z",
+      "published_at": "2026-12-03T14:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/business/customer-stories/intuit"
+    },
     "url:4cf9df9198c3a0b2f2b5462f5b1f86fd4b0a4ba975aac7dde9c57995f783ada8": {
       "article_id": "mlcommons-1dd28cc8",
       "first_seen_at": "2026-10-14T19:27:31.987048Z",
@@ -2826,6 +2854,13 @@
       "published_at": "2026-11-05T12:00:14Z",
       "source": "mistral-ai",
       "url": "https://mistral.ai/news/build-with-studio"
+    },
+    "url:5bd1befd09e03063d77ca0e1ad7f19077b0e3f78c3957ff50d7bbaa9b7ad3cc4": {
+      "article_id": "openai-news-ddb17ef7",
+      "first_seen_at": "2026-12-03T17:20:51.951796Z",
+      "published_at": "2026-12-02T08:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
     },
     "url:5c3907356da7f745f17db19dcd41ed48579567790b5c66239aec34ab1dfc55f6": {
       "article_id": "aws-machine-learning-1d6cc266",
@@ -3349,6 +3384,13 @@
       "published_at": "2026-11-05T00:22:12Z",
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.7.6"
+    },
+    "url:6ceb81f63199a4b7e8c3fa86a92cd81835033bbb940322d2845e0a326e26f8a6": {
+      "article_id": "mistral-ai-2f0053f0",
+      "first_seen_at": "2026-12-03T17:20:51.951796Z",
+      "published_at": "2026-12-02T10:43:32Z",
+      "source": "mistral-ai",
+      "url": "https://mistral.ai/news/content-authenticity"
     },
     "url:6d4ec902c728a02128d0e9d0f2d97315b31b6e3516e9601be6e9577b06f5790c": {
       "article_id": "openai-news-18d88c0e",
@@ -4081,6 +4123,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/agentic-data-operations-platform-adop-data-engineering-into-hours"
     },
+    "url:85f785e2b7269ec7a4a1142e21814c86eaf95fda1a86633ae08a28610bda3ff5": {
+      "article_id": "github-ai-ml-46fc4869",
+      "first_seen_at": "2026-12-03T17:20:51.951796Z",
+      "published_at": "2026-12-02T18:30:34Z",
+      "source": "github-ai-ml",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code"
+    },
     "url:86270e4804bb2ac11cfff1ed3a54fa1fc8e02228d1ad8f7d898297128a59bbce": {
       "article_id": "aws-machine-learning-15fd3419",
       "first_seen_at": "2026-10-05T22:03:36.189687Z",
@@ -4298,6 +4347,13 @@
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/allenai/statebench"
     },
+    "url:8d911eb36001a8ea18e116eab202ccc80e9e16c00bb42904388bfb67c822038a": {
+      "article_id": "hugging-face-4b8bcf29",
+      "first_seen_at": "2026-12-03T17:20:51.951796Z",
+      "published_at": "2026-12-02T15:06:47Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+    },
     "url:8e9d4a60984ee94c46052a2065e96ea12b8c79af46543e156599572a446f6d94": {
       "article_id": "aws-machine-learning-eb04407d",
       "first_seen_at": "2026-08-14T16:08:42.817998Z",
@@ -4360,6 +4416,13 @@
       "published_at": "2026-09-21T12:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/higgsfield-from-prompt-to-production-with-astra"
+    },
+    "url:8fe571ad384ef01f083e9297e100f504bc6f60f20d6f8feb1613ccdb17aaa5a1": {
+      "article_id": "hugging-face-93850bf5",
+      "first_seen_at": "2026-12-03T17:20:51.951796Z",
+      "published_at": "2026-12-02T00:00:00Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/voice-code-bench"
     },
     "url:90249c2a3882c6d31b88e7cea8a85045e4eeb6a0a24ec30e6774300a2c2f9921": {
       "article_id": "openai-news-3af6b113",
@@ -5300,6 +5363,13 @@
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/pruning-llms-like-a-physicist-block-removal-as-an"
     },
+    "url:aebbfcc22f9e39429d85af5908934ffd97580d747bc815489850a100adeca17b": {
+      "article_id": "mistral-ai-883734e9",
+      "first_seen_at": "2026-12-03T17:20:51.951796Z",
+      "published_at": "2026-12-02T05:19:19Z",
+      "source": "mistral-ai",
+      "url": "https://mistral.ai/news/glm-5-4"
+    },
     "url:aec50bce133680e8ddf125ac991e61d50a8d53bb9eddfa9b035860d493aa2898": {
       "article_id": "aws-machine-learning-829fc29f",
       "first_seen_at": "2026-08-12T16:12:48.060680Z",
@@ -5481,6 +5551,13 @@
       "published_at": "2026-08-19T20:40:45Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-fanatics-betting-and-gaming-built-a-multi-agent-customer-support-system"
+    },
+    "url:b29cd02dde08de0185ebe86362fc84a82688c9b09094687ddda67ea37241ce12": {
+      "article_id": "openai-news-46b2dbac",
+      "first_seen_at": "2026-12-03T17:20:51.951796Z",
+      "published_at": "2026-12-02T20:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
     },
     "url:b32e9b847135398762b9f07d35cf91524321a4ec5b7684b5ff2392213918b73a": {
       "article_id": "openai-news-28082e02",
@@ -6091,6 +6168,13 @@
       "source": "apple-ml-research",
       "url": "https://machinelearning.apple.com/research/denoising-aware-credit-assignment"
     },
+    "url:c6973ed0646c10d31c90d79c9b13ff3f609066b0606ac2cdd8a98dd1506c1f65": {
+      "article_id": "mlcommons-714d08a3",
+      "first_seen_at": "2026-12-03T17:20:51.951796Z",
+      "published_at": "2026-12-02T15:13:02Z",
+      "source": "mlcommons",
+      "url": "https://mlcommons.org/2026/12/mlperf-client-v2-5"
+    },
     "url:c69b58c8afe4ed5cc82e12b04e34a7d8e66d04bcadb39c5b00b07c12cab81cca": {
       "article_id": "aws-machine-learning-d2c65c77",
       "first_seen_at": "2026-10-29T20:21:15.611725Z",
@@ -6132,6 +6216,13 @@
       "published_at": "2026-10-13T14:25:00Z",
       "source": "mlcommons",
       "url": "https://mlcommons.org/2026/10/open-submissions-endpoints-v1-0"
+    },
+    "url:c86dc9c84cf7f4909bc18a7951e0d08b15972600adc0faf2b0a3d22ca875869e": {
+      "article_id": "hugging-face-4e8692e1",
+      "first_seen_at": "2026-12-03T17:20:51.951796Z",
+      "published_at": "2026-12-03T15:55:32Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/allenai/molmo3"
     },
     "url:c876496118766282bf936d94e85af52c106c72c558b1b21810f2463c7a54d531": {
       "article_id": "vllm-releases-507c7381",
@@ -6237,6 +6328,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/prepare-web-content-for-amazon-bedrock-knowledge-bases-with-crawl4ai"
     },
+    "url:cb268dfcb2ffdabc133d69ee29f2a7d3edab069083c25f7f1d095719ebf8d1f6": {
+      "article_id": "openai-news-7f5ac086",
+      "first_seen_at": "2026-12-03T17:20:51.951796Z",
+      "published_at": "2026-12-02T20:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest"
+    },
     "url:cb7928ba1a13a260a9b5b33777912b232664293c964c4974a9c6bf8ececed27c": {
       "article_id": "mistral-ai-3ade8303",
       "first_seen_at": "2026-08-25T04:03:45.951557Z",
@@ -6264,6 +6362,13 @@
       "published_at": "2026-11-12T00:00:00Z",
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/3d-lora-finetuning"
+    },
+    "url:cbe7fe7c43bf2c4248c737e94fa90c21f4695aa6b51e422f582ae43b664af0f9": {
+      "article_id": "hugging-face-57fade11",
+      "first_seen_at": "2026-12-03T17:20:51.951796Z",
+      "published_at": "2026-12-03T05:01:31Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
     },
     "url:cc3d0ac48231448ce58666765641670f54b8dd433c8df85dffcc57804ac94ee3": {
       "article_id": "apple-ml-research-9ce74c8c",
@@ -6783,6 +6888,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/strengthening-online-child-safety"
     },
+    "url:dd8e6425b9f8aa2da7269f765a54b188870ac4893e40291470d4ba24dfe4baea": {
+      "article_id": "langchain-releases-25c4b97f",
+      "first_seen_at": "2026-12-03T17:20:51.951796Z",
+      "published_at": "2026-12-03T16:59:39Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6"
+    },
     "url:de08f1cfdedd109d1ecdd3b97781af5fe7d7838d76c57e844b9245f90e07f193": {
       "article_id": "aws-machine-learning-d89c0368",
       "first_seen_at": "2026-10-14T19:27:31.987048Z",
@@ -7146,6 +7258,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/jump-trading"
     },
+    "url:ebbfe3d9f0b372574a4848ad7dd27755101beef352848deedeb94ec2759e5cbd": {
+      "article_id": "apple-ml-research-d1c03caa",
+      "first_seen_at": "2026-12-03T17:20:51.951796Z",
+      "published_at": "2026-12-03T00:00:00Z",
+      "source": "apple-ml-research",
+      "url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning"
+    },
     "url:ebc5821a44c45c7a5386a7b98a285e9f1b977894a7f66b75b993a724c0e9fd04": {
       "article_id": "google-deepmind-656bc718",
       "first_seen_at": "2026-08-06T23:21:45.836993Z",
@@ -7180,6 +7299,13 @@
       "published_at": "2026-10-28T14:58:17Z",
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary"
+    },
+    "url:ec78dea2980176a137be9e266febb4ec9ad6c67de75318c0f7f55ee0c2b3f93f": {
+      "article_id": "langchain-releases-7f7b9ba7",
+      "first_seen_at": "2026-12-03T17:20:51.951796Z",
+      "published_at": "2026-12-03T17:02:17Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0"
     },
     "url:ecd295cd80fbdb5f0bdd3a6049720c3cb955c7794916b348e1fbc196d4c17c77": {
       "article_id": "aws-machine-learning-964f44d0",
@@ -7417,6 +7543,13 @@
       "published_at": "2026-11-10T07:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/ai-effect-on-freelance-work"
+    },
+    "url:f428fd236726746dfb2fd5093111a5a0944e8209436d310fa5162504316d0d80": {
+      "article_id": "mistral-ai-fbfe8a01",
+      "first_seen_at": "2026-12-03T17:20:51.951796Z",
+      "published_at": "2026-12-02T10:46:44Z",
+      "source": "mistral-ai",
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark"
     },
     "url:f4412618f8cd919edf4553e282f7925e569550e7c2ccee6dafeb60f4887f77b4": {
       "article_id": "apple-ml-research-8e39f087",

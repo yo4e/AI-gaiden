@@ -294,6 +294,13 @@
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/Hcompany/holo4"
     },
+    "url:09daa45a3d75643fd2b9c6985987ad5c3b0fe48a5e268fadf5a635861ded16e4": {
+      "article_id": "apple-ml-research-d47feac3",
+      "first_seen_at": "2026-12-05T22:20:49.793856Z",
+      "published_at": "2026-12-05T00:00:00Z",
+      "source": "apple-ml-research",
+      "url": "https://machinelearning.apple.com/research/core-contextual-representations"
+    },
     "url:09db2a0bd84188bdf4753fc362646e95c84074323ad8265c9f876d5d6427aa45": {
       "article_id": "aws-machine-learning-9d1b7e13",
       "first_seen_at": "2026-08-26T16:36:07.201345Z",
@@ -2476,6 +2483,13 @@
       "published_at": "2026-11-23T17:00:00Z",
       "source": "google-ai",
       "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps"
+    },
+    "url:4f74d0be62886077cb1d859622bdec2c22b9832b418ad52b8cde67587f0e9e4c": {
+      "article_id": "openai-news-92fa63b0",
+      "first_seen_at": "2026-12-05T22:20:49.793856Z",
+      "published_at": "2026-12-05T09:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
     },
     "url:4fc56175fe1737a351bc315777a9833ce207af71356214c77fe512b758f8de9b": {
       "article_id": "aws-machine-learning-dc9c57e3",

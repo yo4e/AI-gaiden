@@ -6692,6 +6692,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/custom-reward-functions-for-multi-turn-reinforcement-learning-with-amazon-nova-forge"
     },
+    "url:d5586bff1aad9fb6a4c5d0d16e50023b287288b574960f74080928f13381a3b8": {
+      "article_id": "openai-news-a718a986",
+      "first_seen_at": "2026-12-05T12:06:28.776048Z",
+      "published_at": "2026-12-04T00:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    },
     "url:d5bec1fa3b07f6176fa03190954427ee2c2493cf5f6d9d960e85f10626388156": {
       "article_id": "aws-machine-learning-1bb2e38e",
       "first_seen_at": "2026-11-21T11:14:39.821116Z",

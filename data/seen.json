@@ -1719,6 +1719,13 @@
       "source": "ollama-releases",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.1"
     },
+    "url:37fce2860926818c268ea9bcc45c50153dbd249da49c78ce04985fadb3397e67": {
+      "article_id": "langchain-releases-9ec9ebe3",
+      "first_seen_at": "2026-12-07T13:39:48.822826Z",
+      "published_at": "2026-12-07T02:05:32Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2"
+    },
     "url:3802aa15c4b6ae22021ae0ee38d1b326bfae76ce787892fb81ed73e6ffa883e6": {
       "article_id": "openai-news-feb21c35",
       "first_seen_at": "2026-09-11T08:07:55.145306Z",

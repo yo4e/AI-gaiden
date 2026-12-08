@@ -308,6 +308,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/bring-your-own-model-with-amazon-sagemaker-ai-script-mode-in-sdk-v3"
     },
+    "url:0a6cf23fae54b1592517241f00e4ed4844575436085b247e6faf2de54e085a45": {
+      "article_id": "aws-machine-learning-2d4ad2aa",
+      "first_seen_at": "2026-12-08T04:26:44.297694Z",
+      "published_at": "2026-12-07T17:08:31Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache"
+    },
     "url:0a728b4df1ea2e24ba1c82d26b599c97bdb14f7c45ec405936ae9072a6839848": {
       "article_id": "aws-machine-learning-cca0719b",
       "first_seen_at": "2026-08-06T23:21:45.836993Z",
@@ -1152,6 +1159,13 @@
       "published_at": "2026-11-18T16:53:05Z",
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.2"
+    },
+    "url:288cba53196ccb940f5bde9fa93c0492d7398d84ae036225aaf48fbe409983ab": {
+      "article_id": "apple-ml-research-99027abe",
+      "first_seen_at": "2026-12-08T04:26:44.297694Z",
+      "published_at": "2026-12-07T00:00:00Z",
+      "source": "apple-ml-research",
+      "url": "https://machinelearning.apple.com/research/rubrics-privileged-information"
     },
     "url:2896758265cec81d95898858cf3558ac9cdd51e4e22038c8fc6ca0aa5193f521": {
       "article_id": "openai-news-099eb72c",
@@ -2254,6 +2268,13 @@
       "published_at": "2026-11-30T12:00:18Z",
       "source": "mistral-ai",
       "url": "https://mistral.ai/news/mistral-multimodal-embed"
+    },
+    "url:483bcfaa2ccaca1f83316237f826860b9ded085a94344b767abb696d04ea1212": {
+      "article_id": "aws-machine-learning-1c191392",
+      "first_seen_at": "2026-12-08T04:26:44.297694Z",
+      "published_at": "2026-12-07T21:20:42Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio"
     },
     "url:485654c1f98a7cdcb6064f6e64d0e23046003494af425773d67115f9624ac235": {
       "article_id": "google-ai-b3d30d4d",
@@ -3923,6 +3944,13 @@
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.4"
     },
+    "url:7f1398a1090283f62ae4d3d706bc853ce6b1af1d11c6346c8a36e4c29ad9f85c": {
+      "article_id": "aws-machine-learning-c6b17968",
+      "first_seen_at": "2026-12-08T04:26:44.297694Z",
+      "published_at": "2026-12-07T16:45:13Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage"
+    },
     "url:7f176d6cec1f7ea9f202722d1bdf7989d73d2c394597d02d638633cdc1824a42": {
       "article_id": "aws-machine-learning-229ee4a5",
       "first_seen_at": "2026-10-13T20:43:12.907993Z",
@@ -3950,6 +3978,13 @@
       "published_at": "2026-10-02T15:46:49Z",
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-text-splitters%3D%3D1.1.3"
+    },
+    "url:8069a655fcba98ba42cde8dc404d30028ff42ff6f4ca65d21d2b2a64498592ea": {
+      "article_id": "aws-machine-learning-c3c261f2",
+      "first_seen_at": "2026-12-08T04:26:44.297694Z",
+      "published_at": "2026-12-07T16:25:10Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai"
     },
     "url:80911412e4d1c0f0cf5f71d0adb2b01d83689d9ff1dfcfa41904e7e4252c4a99": {
       "first_seen_at": "2026-08-04T22:31:58.507698Z",
@@ -5699,6 +5734,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex"
     },
+    "url:b431a0b1cb715f1db13c8627c84a45ce3b8ed5c4fbbd8b46a03090894bb49dff": {
+      "article_id": "mlcommons-31a33c5a",
+      "first_seen_at": "2026-12-08T04:26:44.297694Z",
+      "published_at": "2026-12-07T15:58:56Z",
+      "source": "mlcommons",
+      "url": "https://mlcommons.org/2026/12/mlcommons-joins-harbor-consortium"
+    },
     "url:b436cffff0d8ed3aa0ac95cac875373e4f3d90da0b2e6d33bb631b6a1e05777f": {
       "article_id": "aws-machine-learning-46c845b8",
       "first_seen_at": "2026-08-06T23:21:45.836993Z",
@@ -6252,6 +6294,13 @@
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.0"
     },
+    "url:c47f42f469fa4b6f4824173e83c6be9044b97b29ab83aa8ba9e0784f2ce2ab6c": {
+      "article_id": "langchain-releases-50424cae",
+      "first_seen_at": "2026-12-08T04:26:44.297694Z",
+      "published_at": "2026-12-07T18:27:36Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.8"
+    },
     "url:c4f8aa8005950198d923b7bcdcbf3d41a6058d02cd7c2338515e42cc91030b45": {
       "article_id": "aws-machine-learning-0f356d96",
       "first_seen_at": "2026-10-06T20:22:28.789262Z",
@@ -6447,6 +6496,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace"
     },
+    "url:cae403aa88f4b43af47f035ae023d4450b7d3b7ac512ebe259cd9338d6a820b3": {
+      "article_id": "aws-machine-learning-70002a8e",
+      "first_seen_at": "2026-12-08T04:26:44.297694Z",
+      "published_at": "2026-12-07T16:54:18Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway"
+    },
     "url:caf21556159d27e6ed3777eaa5ab4a5c9256af015b3dc88e2870aa4c964c8194": {
       "article_id": "mlcommons-f7e7de66",
       "first_seen_at": "2026-08-11T16:13:54.723524Z",
@@ -6509,6 +6565,13 @@
       "published_at": "2026-12-03T05:01:31Z",
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+    },
+    "url:cc0676b033594f75df681dc0125908dd81d7d7e9648d8181b2292dda571cfa99": {
+      "article_id": "google-ai-dc6a384e",
+      "first_seen_at": "2026-12-08T04:26:44.297694Z",
+      "published_at": "2026-12-07T18:00:00Z",
+      "source": "google-ai",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027"
     },
     "url:cc3d0ac48231448ce58666765641670f54b8dd433c8df85dffcc57804ac94ee3": {
       "article_id": "apple-ml-research-9ce74c8c",
@@ -6698,6 +6761,13 @@
       "published_at": "2026-11-10T16:56:36Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-tokenomics-data-lake"
+    },
+    "url:d46886757902f8d6781075dd49cbef8ab3284ae69bc3fbfe2f38f4563882c695": {
+      "article_id": "hugging-face-cf020a15",
+      "first_seen_at": "2026-12-08T04:26:44.297694Z",
+      "published_at": "2026-12-07T00:00:00Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all"
     },
     "url:d4eadc6264742490b3b97c71e5dcc4a49ac48417fe72ce4c324d8e49b75b908b": {
       "article_id": "langchain-releases-b5c86ce8",
@@ -7767,6 +7837,13 @@
       "published_at": "2026-10-06T10:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/advancing-computer-use-with-ironclad"
+    },
+    "url:f58d010746dbdb644e0b4a5784b74742c42058981994d7c7c77d398e7b305bf1": {
+      "article_id": "github-ai-ml-bdb39fa5",
+      "first_seen_at": "2026-12-08T04:26:44.297694Z",
+      "published_at": "2026-12-07T16:54:29Z",
+      "source": "github-ai-ml",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost"
     },
     "url:f6095a0e1ccbc10ecef4d670e60f5bafdc5ae220f419ae369d33ed4ae1d64bd8": {
       "article_id": "aws-machine-learning-8df70b2d",

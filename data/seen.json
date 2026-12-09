@@ -461,6 +461,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment"
     },
+    "url:0f270eb783f2718adb9ec0a03504a2667b93e95464d4f576465ddaf7528dfcee": {
+      "article_id": "microsoft-ai-293a98bb",
+      "first_seen_at": "2026-12-09T16:54:22.364828Z",
+      "published_at": "2026-12-08T16:00:00Z",
+      "source": "microsoft-ai",
+      "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/government/2026/12/08/frontier-transformation-in-local-government-the-city-of-barrie"
+    },
     "url:0f2d755e3513ed127d81cc3b88b23a320fe9c2f9530be76a781c0130eff5f409": {
       "article_id": "aws-machine-learning-8f165bad",
       "first_seen_at": "2026-11-03T21:03:56.416119Z",
@@ -1552,6 +1559,13 @@
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.6.5"
     },
+    "url:32a70949230be9549477bf763c22bcd0e3c3e298ca50176e94909a45f254fad1": {
+      "article_id": "microsoft-ai-03ee72ca",
+      "first_seen_at": "2026-12-09T16:54:22.364828Z",
+      "published_at": "2026-12-08T14:15:00Z",
+      "source": "microsoft-ai",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait"
+    },
     "url:32d4e91d243ef07f0795379b14445becfcb04565dd858a765f3d75a5b4c512ce": {
       "article_id": "hugging-face-0c6df335",
       "first_seen_at": "2026-11-04T21:21:28.109238Z",
@@ -1836,6 +1850,13 @@
       "published_at": "2026-10-22T01:33:10Z",
       "source": "ollama-releases",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.9"
+    },
+    "url:39b148bd8d8c41677030d35ee1f19239e2dd747b4f37d5a87b3181467bed1466": {
+      "article_id": "hugging-face-d2d632ef",
+      "first_seen_at": "2026-12-09T16:54:22.364828Z",
+      "published_at": "2026-12-09T00:00:00Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/recall-eval"
     },
     "url:39cad894cdd240fbe2dba606200e547216d43a1655f56c86db3d6329a851a826": {
       "article_id": "openai-news-f757b610",
@@ -3302,6 +3323,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/teens-learn-and-plan"
     },
+    "url:6694e80eb5a880520272d429b74a01b48c7441ae7644d059d79a6a652c333793": {
+      "article_id": "langchain-releases-4423f1ae",
+      "first_seen_at": "2026-12-09T16:54:22.364828Z",
+      "published_at": "2026-12-09T02:15:57Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3"
+    },
     "url:67198745ebf529c8c209e54d56be0e93d5aabc176aa6799246283ea9d03a1b7a": {
       "article_id": "aws-machine-learning-6ff1e3ec",
       "first_seen_at": "2026-10-01T20:22:22.987634Z",
@@ -4529,6 +4557,13 @@
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
     },
+    "url:8e6b1c07d0ac437b58100fdee9843adc06ea50c106339b955acb3268c9d0f688": {
+      "article_id": "openai-news-f6aad89e",
+      "first_seen_at": "2026-12-09T16:54:22.364828Z",
+      "published_at": "2026-12-09T16:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    },
     "url:8e9d4a60984ee94c46052a2065e96ea12b8c79af46543e156599572a446f6d94": {
       "article_id": "aws-machine-learning-eb04407d",
       "first_seen_at": "2026-08-14T16:08:42.817998Z",
@@ -5481,6 +5516,13 @@
       "published_at": "2026-09-01T16:00:00Z",
       "source": "google-ai",
       "url": "https://blog.google/products-and-platforms/products/workspace/google-pics"
+    },
+    "url:ab54aee8fed58cfbedbc06778f1cdf2b5785d3f9a2f185765bb6dae9ffdb6b2d": {
+      "article_id": "google-ai-73abd5db",
+      "first_seen_at": "2026-12-09T16:54:22.364828Z",
+      "published_at": "2026-12-09T17:00:00Z",
+      "source": "google-ai",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research"
     },
     "url:abd52c9f1dde403ea312fe1dcc8f2b7fc27a242eb1ec73041b234fa7076d6a46": {
       "article_id": "openai-news-c3c68dc4",

@@ -691,6 +691,20 @@
       "source": "apple-ml-research",
       "url": "https://machinelearning.apple.com/research/shared-selective-persistent-memory"
     },
+    "url:16554cb7e0fe292ab4bef795cf8090332583954f80ac0ca8d43c503f5dabf0b8": {
+      "article_id": "github-ai-ml-c4d4ef43",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-09T18:29:37Z",
+      "source": "github-ai-ml",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing"
+    },
+    "url:165bd755a4e2d7c94508b20e49bc28e7948768998dea28e8f8bf1b6d6e69e5d9": {
+      "article_id": "aws-machine-learning-9f1fee1a",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-09T17:59:42Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments"
+    },
     "url:1673851a5d77ce2c5516c9f5f26b715679ed95ca66c25ebfadf91fbacb6e0117": {
       "article_id": "aws-machine-learning-908da874",
       "first_seen_at": "2026-11-17T22:56:41.365027Z",
@@ -887,6 +901,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/use-kimi-code-cli-with-models-on-amazon-bedrock"
     },
+    "url:1da7d8d014844a5c36126ac1653f2ba664c43d113170fbf2832171544437318e": {
+      "article_id": "google-ai-eb424c5c",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-10T17:00:00Z",
+      "source": "google-ai",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector"
+    },
     "url:1dbe22633003a2af4fddcdba3c780b2ba9f507be061699ce02dd407e5165c7ab": {
       "article_id": "openai-news-62a47321",
       "first_seen_at": "2026-10-20T08:38:39.944290Z",
@@ -921,6 +942,13 @@
       "published_at": "2026-10-27T15:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/retell-ai"
+    },
+    "url:1e52c52790b497fe8fc73064a3edc061c951234aa0d8719eb9564bd14b733059": {
+      "article_id": "apple-ml-research-5c4c8787",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-10T00:00:00Z",
+      "source": "apple-ml-research",
+      "url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation"
     },
     "url:1e64b36b869d8d72f4a236f7fb42e5a23aafe91926bf8e687db3eee8e069fa2d": {
       "article_id": "openai-news-5574e61e",
@@ -1580,6 +1608,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/gilbert-tobin"
     },
+    "url:33270ab39ee3c0db26b8950466cbdcf1872ac2540418f36befb5a22286e005dd": {
+      "article_id": "hugging-face-7e2edeba",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-10T15:05:52Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
+    },
     "url:332bec2b752a921dc0773efff01ad676064470aa9e86f80b5eb30a32d60686fb": {
       "article_id": "google-ai-a6af3539",
       "first_seen_at": "2026-09-18T18:32:19.193378Z",
@@ -1684,6 +1719,13 @@
       "published_at": "2026-10-26T00:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/introducing-gpt-6-1-terra"
+    },
+    "url:361e2de483d07cc468862547da30c7273dc788a466511c88fac8d0b9e6a2bee1": {
+      "article_id": "hugging-face-26ec30c5",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-10T00:00:00Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office"
     },
     "url:364e712e0335d807c83b2da7640779de88eb13b64c210eed2eb55265f0bcede2": {
       "article_id": "aws-machine-learning-c38d1287",
@@ -2102,6 +2144,13 @@
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.7.1"
     },
+    "url:4012272751c6d9f4f0c87dba589221c84ac8209d7bece0b4fb44b78481bb0536": {
+      "article_id": "aws-machine-learning-295a9b89",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-10T17:02:23Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore"
+    },
     "url:4094d4340f9e66f9e2fcbdf55d52c8459c6b02d6daa5c6c2ae592ebcd92aa22f": {
       "article_id": "openai-news-14372fd1",
       "first_seen_at": "2026-11-02T23:08:35.254956Z",
@@ -2178,6 +2227,13 @@
       "published_at": "2026-09-24T00:00:00Z",
       "source": "apple-ml-research",
       "url": "https://machinelearning.apple.com/research/latent-space-distillation"
+    },
+    "url:41662e5aecd5b067d63cb06ee05d62fdfef18c30ae404f14307269ef79dc1f09": {
+      "article_id": "openai-news-7a7fbdc3",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-10T15:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing"
     },
     "url:419a0d7bd8653188b6f438f24918653839815edcf001cf2cbbd21c040a0085a3": {
       "article_id": "google-ai-493285a4",
@@ -2840,6 +2896,13 @@
       "published_at": "2026-08-13T00:00:00Z",
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/icml-2026-open-reproductions"
+    },
+    "url:585b0585129e8983686bf5bad8934b52c53a20ae09164ab8fa32fcdd3b412c6c": {
+      "article_id": "aws-machine-learning-f4631d50",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-10T17:09:29Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer"
     },
     "url:5890b1cfd4cc38aa3885e02e9fc3010d881da63d5d8b82ee82ae0ed7c4531d58": {
       "article_id": "hugging-face-2406b838",
@@ -4230,6 +4293,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-u-mobile-built-agentic-telco-operations-with-amazon-bedrock-agentcore"
     },
+    "url:83f53d7fcbd43b0dff8ade2931ba8bb9214a4eb9454d5e38b51562a3ae308641": {
+      "article_id": "hugging-face-b064bd92",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-10T09:18:08Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2"
+    },
     "url:841b4e2a79b2cbb57818447f04c68e6d0974f594b8daa220735dc7ca93e4ca62": {
       "article_id": "apple-ml-research-950c545d",
       "first_seen_at": "2026-08-19T04:02:41.847930Z",
@@ -4507,6 +4577,13 @@
       "published_at": "2026-09-08T16:21:57Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/benchmarking-small-llm-inference-on-sagemaker-ai-g7-vs-g5-and-g6"
+    },
+    "url:8b61f33c514458c8625b589910a784f2b161ba6dbe6594f785d0e8d2b4ec3925": {
+      "article_id": "google-ai-742a79d0",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-10T16:00:00Z",
+      "source": "google-ai",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership"
     },
     "url:8c10bd00da2e478d246d8a5ed5ef6c67574eeadd8eaf7af8addbaf53aeec5060": {
       "article_id": "hugging-face-5afcd318",
@@ -4919,6 +4996,13 @@
       "source": "google-ai",
       "url": "https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks"
     },
+    "url:9aaa3714ce73d7126d38cbb6fd0357227840ca3e19df23203b05498194216ec6": {
+      "article_id": "openai-news-e160ad82",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-09T18:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+    },
     "url:9b368ab3b44b71646ac31c56aeacafc116c8c183c551b967038957d535a25386": {
       "article_id": "github-ai-ml-8e809aab",
       "first_seen_at": "2026-08-27T14:17:35.478713Z",
@@ -5308,6 +5392,13 @@
       "source": "google-deepmind",
       "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"
     },
+    "url:a66c1182f9780ed0e404e200455271e7774cbde2925ff6d58cee5676cdca56ee": {
+      "article_id": "google-deepmind-0fc3cb0b",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-10T17:06:40Z",
+      "source": "google-deepmind",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio"
+    },
     "url:a6c105c432ecc07f666d5ab8a878cea86cba004c8964d96e5901d795dc2c039c": {
       "article_id": "aws-machine-learning-4ce4369b",
       "first_seen_at": "2026-08-22T03:59:35.106781Z",
@@ -5601,6 +5692,20 @@
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/allenai/benchmirt"
     },
+    "url:ada45d5be6304ad49dfcb258764ce72aa5242a25cf9b523a84dc38e930d4f8ea": {
+      "article_id": "langchain-releases-f1cbc8fb",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-09T19:30:08Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3"
+    },
+    "url:adb9ea4239c5bf881804dd50911f4c7214a02d80ff7c87516cc7074d1a4d4d11": {
+      "article_id": "aws-machine-learning-00056509",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-10T16:52:43Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock"
+    },
     "url:adfc9716558ca6b5ec069670983997e3594216792ae01ceb681cf2c43a457991": {
       "article_id": "github-ai-ml-42285f74",
       "first_seen_at": "2026-09-23T19:06:23.325697Z",
@@ -5670,6 +5775,13 @@
       "published_at": "2026-09-29T13:07:00Z",
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source"
+    },
+    "url:afce53640cc55b89a21af867a493f581d1c0e217eed0cd6aa428966efa33b1ec": {
+      "article_id": "aws-machine-learning-d20f3817",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-09T17:59:36Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay"
     },
     "url:afd54bbe19c44fc2e616fa805e0fa788f08fdafd3f923e81779864556c01fdd7": {
       "article_id": "mistral-ai-a0bbdde2",
@@ -5838,6 +5950,13 @@
       "published_at": "2026-08-07T00:00:00Z",
       "source": "apple-ml-research",
       "url": "https://machinelearning.apple.com/research/scaling-categorical-flow-maps"
+    },
+    "url:b3ed5f58773c340f21d8e1f97c7d0989d0397d9db8d3e1d9736a93d829497c74": {
+      "article_id": "apple-ml-research-65640563",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-09T00:00:00Z",
+      "source": "apple-ml-research",
+      "url": "https://machinelearning.apple.com/research/persistent-awareness-external-memory"
     },
     "url:b42ac281ecaf56c08abb695644df43cc6560bb332ec6641a0a17b2c01529c31f": {
       "article_id": "openai-news-1356dd90",
@@ -6769,6 +6888,27 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/responsible-ai-governance-how-aws-positions-customers-to-align-with-iso-iec-420052025"
     },
+    "url:cf030aa2cfc262793e89031280fccf9b7f86f14f6bdb99e00a2b249626653ad3": {
+      "article_id": "openai-news-f9897e0d",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-10T14:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/honoring-human-rights-defenders"
+    },
+    "url:cfa192dac0f252fe3815cdc3f90e805e593e67aceba4b2af22ce374aedbcf7ad": {
+      "article_id": "hugging-face-fbf2cca4",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-10T00:00:00Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/phonon-15-languages"
+    },
+    "url:d07834eb3d561c9210d3e3314faa5df7893738c66f1541e095ef4fcc465a8bfc": {
+      "article_id": "openai-news-e2d483ea",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-09T09:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    },
     "url:d0eeb55e629a0ebb58fb452c3debdbbe6f72040b66eb840dcf84c03f07e9f23b": {
       "article_id": "apple-ml-research-a0241e6c",
       "first_seen_at": "2026-11-11T22:00:31.549073Z",
@@ -6992,6 +7132,13 @@
       "published_at": "2026-09-08T17:03:20Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/govern-models-with-mlflow-and-amazon-sagemaker-ai-model-registry-sync-part-1"
+    },
+    "url:d84a02b6fe9592f353c22829e75875b608cd1783c28b07b92ad5b9d3da4bbfbf": {
+      "article_id": "google-ai-ed6928c2",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-10T17:00:00Z",
+      "source": "google-ai",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live"
     },
     "url:d8531b3bebbaf6641750e3efb410170dc9d4eacb196bd3e1d8ae895c0bc27335": {
       "article_id": "google-deepmind-bc6e556d",
@@ -7384,6 +7531,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/an-alien-mind"
     },
+    "url:e139230d88f71be26c8c3aa1274fd5d13a42ac4739073f7c48b6ca0a2e7e876d": {
+      "article_id": "hugging-face-37e583f7",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-10T00:00:00Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/color-speech"
+    },
     "url:e192e4f92a704298f96f725cc3ae96c30d788d917e1f7b38ef8d7e63567c6b73": {
       "article_id": "google-ai-9b525b73",
       "first_seen_at": "2026-11-10T21:19:52.271120Z",
@@ -7460,6 +7614,13 @@
       "published_at": "2026-09-21T16:36:10Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-bmw-group-detects-cost-anomalies-across-14000-cloud-accounts"
+    },
+    "url:e472e806ce2378d49626034f519d5e7a6429e47d61c0cfbf939eae910a07ea13": {
+      "article_id": "google-ai-0e81d6bc",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-09T22:30:00Z",
+      "source": "google-ai",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents"
     },
     "url:e4887ae13cdf3e0d1a57b577c2d965898d8b92d3c1978971eeb1fa95871f6051": {
       "article_id": "aws-machine-learning-a25818b2",
@@ -7887,6 +8048,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/icymi-what-landed-for-ai-builders-in-september-2026"
     },
+    "url:f2b8fd3b28cd3345ae8efe12bb6851077c0995de6c2c2ecfe531187190c938de": {
+      "article_id": "google-ai-7624d955",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-10T17:00:00Z",
+      "source": "google-ai",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion"
+    },
     "url:f2ff7f76056120414cf01f1bb6ef7b8e983d9d91ccfa0c5266573b74a0f9d93f": {
       "article_id": "openai-news-63fa4f2e",
       "first_seen_at": "2026-09-23T19:06:23.325697Z",
@@ -7907,6 +8075,13 @@
       "published_at": "2026-09-16T17:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/model-misalignment-reporting-framework"
+    },
+    "url:f3b98ebd5cc3efb04e7a2538e5843efe08994cbaba4b80a4d1aacd590ec0aad6": {
+      "article_id": "google-deepmind-d97cd9f9",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-10T13:59:25Z",
+      "source": "google-deepmind",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell"
     },
     "url:f3fc54cd1d78c100d666a9c2ab2fb50b602d94d149788dbd0586059b0a0e8b98": {
       "article_id": "openai-news-bab2c1b0",
@@ -8033,6 +8208,20 @@
       "published_at": "2026-11-21T00:14:26Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill"
+    },
+    "url:f6ededc1f32da3900b7bd343102d7c9cfde88eb1d6efa5b8933fdb76dc94ada9": {
+      "article_id": "github-ai-ml-aeb5ffdd",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-10T01:36:41Z",
+      "source": "github-ai-ml",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026"
+    },
+    "url:f70619603c0a936bf4a44669fb2af3da53417f1482512f9493133a773044320c": {
+      "article_id": "github-ai-ml-0836576e",
+      "first_seen_at": "2026-12-10T18:24:26.997537Z",
+      "published_at": "2026-12-09T17:01:50Z",
+      "source": "github-ai-ml",
+      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program"
     },
     "url:f727b4e1831e7a08543a22d379f849c9a924a54986db4946136025a8bdd9d5cb": {
       "article_id": "llama-cpp-releases-bf14d736",

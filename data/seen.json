@@ -684,6 +684,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/introducing-gpt-6-cyber"
     },
+    "url:14f8043db451c29fcfa0821cead8e485c2eba4223bac813a3f1dfc3a21297c0d": {
+      "article_id": "langchain-releases-bee67ee5",
+      "first_seen_at": "2026-12-11T19:43:53.361640Z",
+      "published_at": "2026-12-10T21:20:06Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0"
+    },
     "url:1562b9a478adb2d95ad963875cef2be8c619ba26f57fed3a6b8119ced0730518": {
       "article_id": "apple-ml-research-66062546",
       "first_seen_at": "2026-09-16T18:56:14.102211Z",
@@ -1159,6 +1166,13 @@
       "published_at": "2026-11-05T02:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure"
+    },
+    "url:262bf506e3e1dae9622e476fb7031c3d2c8c25cde59e426baece687562b392ab": {
+      "article_id": "openai-news-5e65a19c",
+      "first_seen_at": "2026-12-11T19:43:53.361640Z",
+      "published_at": "2026-12-10T12:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/policies/au-privacy-information"
     },
     "url:2690558920b683f436705f883e7be7c7b496af0690c85cbb72e9d0479d551ca1": {
       "article_id": "github-ai-ml-0c4ee4c0",
@@ -1984,6 +1998,13 @@
       "source": "google-deepmind",
       "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery"
     },
+    "url:3b891474f1ec041d53fe08ebc8db87d841182bae696d54b0a314a4ffae9e3dc0": {
+      "article_id": "hugging-face-6672c85e",
+      "first_seen_at": "2026-12-11T19:43:53.361640Z",
+      "published_at": "2026-12-11T00:00:00Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/training-swarms-part-2"
+    },
     "url:3b8b975a4a1492fdff3560d4ac07ada705bf84610c19d8ccb0e6f526f07d6361": {
       "article_id": "aws-machine-learning-ebd754ff",
       "first_seen_at": "2026-08-19T04:02:41.847930Z",
@@ -1997,6 +2018,13 @@
       "published_at": "2026-10-21T17:31:04Z",
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-perplexity%3D%3D1.4.2"
+    },
+    "url:3baa282a83f6b37a867cf2c848c2e9088b7afb9643d5ace9250292964595c780": {
+      "article_id": "aws-machine-learning-3ef38a1c",
+      "first_seen_at": "2026-12-11T19:43:53.361640Z",
+      "published_at": "2026-12-10T21:29:28Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs"
     },
     "url:3bb7f581684ef39f682a46396a665f075fa27df6a09a63af3f2472fe000dfd23": {
       "article_id": "aws-machine-learning-d52ce9ed",
@@ -2144,6 +2172,13 @@
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.7.1"
     },
+    "url:4009cd96dd72937025034d39b617c46eaeb7f660099f62532cbcb24464ecd96f": {
+      "article_id": "openai-news-db892447",
+      "first_seen_at": "2026-12-11T19:43:53.361640Z",
+      "published_at": "2026-12-10T08:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    },
     "url:4012272751c6d9f4f0c87dba589221c84ac8209d7bece0b4fb44b78481bb0536": {
       "article_id": "aws-machine-learning-295a9b89",
       "first_seen_at": "2026-12-10T18:24:26.997537Z",
@@ -2220,6 +2255,13 @@
       "published_at": "2026-09-24T20:00:00Z",
       "source": "github-ai-ml",
       "url": "https://github.blog/ai-and-ml/github-copilot/when-chat-is-the-wrong-ui"
+    },
+    "url:413991a54afca56ae059823d72542f295994a7f6cb2ccbe7e2df2ae92b32f990": {
+      "article_id": "hugging-face-d7539040",
+      "first_seen_at": "2026-12-11T19:43:53.361640Z",
+      "published_at": "2026-12-10T19:15:09Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
     },
     "url:415e037d984fa04b5aa5927376b595ed068d458f95b58ac73c15f4cc40f31be5": {
       "article_id": "apple-ml-research-df820d04",
@@ -2700,6 +2742,13 @@
       "published_at": "2026-11-18T21:38:22Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/design-responsible-ai-controls-for-amazon-aurora-postgresql"
+    },
+    "url:5232e4b68b587092bc7d4e96b5c17bfa6ea4bb273799a262bbb6256fbafc49bb": {
+      "article_id": "hugging-face-9f85fe1c",
+      "first_seen_at": "2026-12-11T19:43:53.361640Z",
+      "published_at": "2026-12-11T00:00:00Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/hf-s3ream"
     },
     "url:52431ca79a409b52659fbc257b3fe0cbd3c4cb5ff22254096727c096cc4e8df2": {
       "article_id": "aws-machine-learning-80b22a97",
@@ -3951,12 +4000,26 @@
       "source": "google-ai",
       "url": "https://blog.google/innovation-and-ai/technology/ai/winner-future-vision-xprize"
     },
+    "url:7be6888ac74d2b888c766ff4bfafc10a5b230bef5b5a5a4190d3bc81a0290469": {
+      "article_id": "github-ai-ml-d665bf7f",
+      "first_seen_at": "2026-12-11T19:43:53.361640Z",
+      "published_at": "2026-12-10T22:01:44Z",
+      "source": "github-ai-ml",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident"
+    },
     "url:7c109bf5e7c5155862b1b1b83546ebfa43764730d1b2715afdf488c05e7fdca5": {
       "article_id": "aws-machine-learning-ec2ed162",
       "first_seen_at": "2026-10-26T20:33:22.505611Z",
       "published_at": "2026-10-26T17:56:58Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/fleet-wide-computer-vision-lifecycle-at-the-edge-with-sagemaker-sdk-v3"
+    },
+    "url:7ca95df875c0ffa18ab1a448f39ec1709de7ee062e78bef78d3d8f520b536b0d": {
+      "article_id": "google-deepmind-228ca71c",
+      "first_seen_at": "2026-12-11T19:43:53.361640Z",
+      "published_at": "2026-12-11T14:59:34Z",
+      "source": "google-deepmind",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"
     },
     "url:7ce1dacb4f2add5e1d2594f379e6822ef702235d8f27e6972ef618843ff950f7": {
       "article_id": "llama-cpp-releases-c7c68982",
@@ -5024,6 +5087,13 @@
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/gradio-workflow-guide"
     },
+    "url:9ba5e1c529236731cdba7839695c05c827c12a607d2f0330e504456c5ae069af": {
+      "article_id": "aws-machine-learning-de40a1cd",
+      "first_seen_at": "2026-12-11T19:43:53.361640Z",
+      "published_at": "2026-12-10T19:11:01Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore"
+    },
     "url:9bafa93fe08b847d5d92140912eaaad9a7a6da1c55940aa1439e6fdd8c2d3c44": {
       "article_id": "openai-news-bf0b0d05",
       "first_seen_at": "2026-08-12T22:06:40.410035Z",
@@ -5140,6 +5210,13 @@
       "published_at": "2026-11-09T18:21:19Z",
       "source": "ollama-releases",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.16"
+    },
+    "url:9e85afc27f696ecfd4752d3e515237b7f45d0201a5d3b9043b939e47c3dad7a2": {
+      "article_id": "aws-machine-learning-f47cde8b",
+      "first_seen_at": "2026-12-11T19:43:53.361640Z",
+      "published_at": "2026-12-10T20:12:17Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory"
     },
     "url:9eb8c760edade595b4c7ef0228c2cef0f074914ff1416d4158875e0a6200acd3": {
       "article_id": "aws-machine-learning-fc27445c",
@@ -5329,6 +5406,13 @@
       "published_at": "2026-11-30T00:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+    },
+    "url:a4370d0fc0a3903f49fae865bed9ae7afe802202a6d61cab8a1853fc4b78a4ec": {
+      "article_id": "langchain-releases-14930362",
+      "first_seen_at": "2026-12-11T19:43:53.361640Z",
+      "published_at": "2026-12-10T21:01:39Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.4"
     },
     "url:a491aa90d650ab2bf91e0a7d38a72e157edfbef974240c627de775007f1696bc": {
       "article_id": "openai-news-d048b96b",
@@ -6483,6 +6567,13 @@
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-huggingface%3D%3D1.3.0"
     },
+    "url:c3785667e3b088e9fc56db1955c27d98602fced0fea52d55f1b4cc9bd4f646df": {
+      "article_id": "apple-ml-research-7c931602",
+      "first_seen_at": "2026-12-11T19:43:53.361640Z",
+      "published_at": "2026-12-10T00:00:00Z",
+      "source": "apple-ml-research",
+      "url": "https://machinelearning.apple.com/research/knack-sample-efficient-learning"
+    },
     "url:c38af6e5cae43e23a64c1d509c6a587da67c166f4c093fc7e47ef57f26c07a7c": {
       "article_id": "openai-news-bd4abc5c",
       "first_seen_at": "2026-10-02T19:58:45.453740Z",
@@ -6726,6 +6817,13 @@
       "published_at": "2026-11-09T19:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace"
+    },
+    "url:cad960d3755d9e18345596cea43c597aae22f28d0f02b7b9e31f51cecab1da63": {
+      "article_id": "apple-ml-research-7c14fdce",
+      "first_seen_at": "2026-12-11T19:43:53.361640Z",
+      "published_at": "2026-12-10T00:00:00Z",
+      "source": "apple-ml-research",
+      "url": "https://machinelearning.apple.com/research/astra-bench"
     },
     "url:cae403aa88f4b43af47f035ae023d4450b7d3b7ac512ebe259cd9338d6a820b3": {
       "article_id": "aws-machine-learning-70002a8e",
@@ -7559,6 +7657,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/govern-ai-agent-access-with-okta-cross-app-access-and-amazon-bedrock-agentcore-part-2"
     },
+    "url:e27a1dbbe2b6f08aae198154b99afb25bc40589623d6070bc975412982e481b8": {
+      "article_id": "aws-machine-learning-f3beda64",
+      "first_seen_at": "2026-12-11T19:43:53.361640Z",
+      "published_at": "2026-12-11T16:12:47Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview"
+    },
     "url:e2ed7680c50ae3f074e04f962f033e8bab070f352fa8087e45258e537064a005": {
       "article_id": "openai-news-6fd13522",
       "first_seen_at": "2026-10-28T20:20:27.243969Z",
@@ -7684,6 +7789,13 @@
       "published_at": "2026-08-26T16:51:53Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-godaddy-transformed-its-analytics-with-amazon-quick"
+    },
+    "url:e81222d1930030d56abfa0c16857c0f4533a922cfd8b569c89adb186a4e8ebd5": {
+      "article_id": "openai-news-18e751cd",
+      "first_seen_at": "2026-12-11T19:43:53.361640Z",
+      "published_at": "2026-12-11T00:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
     },
     "url:e81b1dea7ce0fb42c97855621c52f6a49d0893d2f06b0ac1c6c329bdc3da8830": {
       "article_id": "hugging-face-9eefcc94",
@@ -8014,6 +8126,13 @@
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/quantization-aware-healing"
     },
+    "url:f1ced45513c8b7d64e737d3e6bfd79472c8800a29132ed51fae1c8de3581925d": {
+      "article_id": "aws-machine-learning-93967f48",
+      "first_seen_at": "2026-12-11T19:43:53.361640Z",
+      "published_at": "2026-12-10T22:29:27Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore"
+    },
     "url:f1d4877545a986a0c7349b5eb5d1a44624b88463c561ca50722ab9ee15c187b7": {
       "first_seen_at": "2026-08-04T22:31:58.507698Z",
       "published_at": "2026-08-04T19:02:34Z",
@@ -8320,6 +8439,13 @@
       "published_at": "2026-10-26T23:08:48Z",
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.7.3"
+    },
+    "url:f99708335c4c3e94a6de9159f928f1931cea406cb172aa3b615b448321abf04b": {
+      "article_id": "langchain-releases-edbb3964",
+      "first_seen_at": "2026-12-11T19:43:53.361640Z",
+      "published_at": "2026-12-11T15:17:19Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.1"
     },
     "url:f9bd82dcc84144a976df35ddc8359b370cf94a8395874aed71aeb9975a9784fc": {
       "article_id": "langchain-releases-fb8cf7b8",

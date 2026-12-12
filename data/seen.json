@@ -2806,6 +2806,13 @@
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
     },
+    "url:5394e7f26c40f87f0c4e6fe31dfaafe64305e8fe0be20bb91c334c36247a8371": {
+      "article_id": "langchain-releases-1f26f9f6",
+      "first_seen_at": "2026-12-12T18:24:22.089686Z",
+      "published_at": "2026-12-11T23:07:59Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.1"
+    },
     "url:5399dbf32efb644bb70c8ce273a5dcba59d370e75c88a6512b2566c9a097cb72": {
       "article_id": "mlcommons-ebe69c69",
       "first_seen_at": "2026-10-29T20:21:15.611725Z",
@@ -6476,6 +6483,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/previewing-ultrafast"
     },
+    "url:c0a538e30a1f2815f9cdd7975c6dd22801290940e4f4ba0d5a1ece1a13ada40e": {
+      "article_id": "langchain-releases-d19664fa",
+      "first_seen_at": "2026-12-12T18:24:22.089686Z",
+      "published_at": "2026-12-12T00:52:04Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9"
+    },
     "url:c0e112286f70a5c900178ec3c9c86945e027ac1763339ad2d27f8af99a6af7a7": {
       "article_id": "aws-machine-learning-c8c22f2e",
       "first_seen_at": "2026-08-11T16:13:54.723524Z",
@@ -6636,6 +6650,13 @@
       "published_at": "2026-11-23T17:09:50Z",
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-exa%3D%3D1.2.0"
+    },
+    "url:c530ccf1893932c2fbedac9b46a0d4f901a4378a2b857fe3e29a786adbda1aa3": {
+      "article_id": "openai-news-552941d2",
+      "first_seen_at": "2026-12-12T18:24:22.089686Z",
+      "published_at": "2026-12-11T19:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
     },
     "url:c59142aad3a717b875d2006884606848f9530a186a95383c4c7e572935374417": {
       "article_id": "github-ai-ml-d16d265a",
@@ -6992,6 +7013,13 @@
       "published_at": "2026-12-10T14:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/honoring-human-rights-defenders"
+    },
+    "url:cf15bcedee2978f9ff064a30175e516f8fe423d87736c40d7a65a407f05b5b03": {
+      "article_id": "langchain-releases-d9f0216e",
+      "first_seen_at": "2026-12-12T18:24:22.089686Z",
+      "published_at": "2026-12-11T23:18:16Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.1"
     },
     "url:cfa192dac0f252fe3815cdc3f90e805e593e67aceba4b2af22ce374aedbcf7ad": {
       "article_id": "hugging-face-fbf2cca4",

@@ -1384,6 +1384,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/aws-named-a-leader-in-the-2026-gartner-magic-quadrant-for-contact-center-as-a-service"
     },
+    "url:2d7364aee2f870a58f75198428f56a3759bb5e5113ba39707019a8407d1e891c": {
+      "article_id": "aws-machine-learning-39359f09",
+      "first_seen_at": "2026-12-14T19:29:01.785641Z",
+      "published_at": "2026-12-14T18:44:07Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands"
+    },
     "url:2d7a5d6b20fff3cd431e56c6c45800450e6e12e3351b563ba22db14d6cc86266": {
       "article_id": "openai-news-bf7e24b7",
       "first_seen_at": "2026-11-16T23:45:55.463910Z",
@@ -2833,6 +2840,13 @@
       "published_at": "2026-11-03T22:52:31Z",
       "source": "ollama-releases",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.15"
+    },
+    "url:5410625b4f9dcddccce55f13986ae0f550c7b16b6aab3a93828994a8c4636573": {
+      "article_id": "openai-news-0674bae9",
+      "first_seen_at": "2026-12-14T19:29:01.785641Z",
+      "published_at": "2026-12-14T00:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
     },
     "url:542ed0bcb34611a395d9f3fa0d9c60868e4f6cf0d4a0e34eb7162ebc02151388": {
       "article_id": "aws-machine-learning-24a8347b",
@@ -4989,6 +5003,13 @@
       "published_at": "2026-10-16T19:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/itau-generative-ai"
+    },
+    "url:974ad9b2839a5e5f6e747d1b846e20bd9010fda999333e476faaa061c472365a": {
+      "article_id": "openai-news-1b423162",
+      "first_seen_at": "2026-12-14T19:29:01.785641Z",
+      "published_at": "2026-12-14T20:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/norad-tracks-santa-2026"
     },
     "url:97659ce0a0e0a6a7f1ffc4bfa9534a4a428828afed79355d19bdcea9e3379cd8": {
       "article_id": "mlcommons-44ed59e3",
@@ -7399,6 +7420,13 @@
       "source": "github-ai-ml",
       "url": "https://github.blog/ai-and-ml/github-copilot/secret-protection-must-scale-with-software"
     },
+    "url:db0dc8bb8f48915592025c28c6e31197ea47fc5450a04575c2b0304c9ec3c30e": {
+      "article_id": "openai-news-315ed8ba",
+      "first_seen_at": "2026-12-14T19:29:01.785641Z",
+      "published_at": "2026-12-14T18:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/meet-skydive"
+    },
     "url:db4572b71eb09cccddf27d76236d4dc5d129d84d0c831a8ecd0d3b1f22ae58fe": {
       "article_id": "aws-machine-learning-e6262d09",
       "first_seen_at": "2026-09-04T18:28:36.682808Z",
@@ -7726,6 +7754,13 @@
       "published_at": "2026-08-21T00:00:00Z",
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/asr-benchmark-optimization"
+    },
+    "url:e3f73663c8b24824fbee4959ac9f7a7fc50b5950026021c64a39238dce293469": {
+      "article_id": "langchain-releases-4240d137",
+      "first_seen_at": "2026-12-14T19:29:01.785641Z",
+      "published_at": "2026-12-14T16:37:34Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.10"
     },
     "url:e3fb265c4a7f0c03e332381c674e35ece02aac3c1eec6df11ee65ed9b8e8bec6": {
       "article_id": "aws-machine-learning-9fad478f",

@@ -1048,6 +1048,13 @@
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/ssh-post-quantum"
     },
+    "url:21f8014500f758da61894386a45ede2866c5940745477e65c8f85b3c87fc53e6": {
+      "article_id": "hugging-face-9d2ff8d3",
+      "first_seen_at": "2026-12-16T22:39:47.771569Z",
+      "published_at": "2026-12-16T00:00:00Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release"
+    },
     "url:22405ea1e27b33a112e5993768ccd8037502e8807b567c66afebae15a259b5d8": {
       "article_id": "openai-news-251db3d5",
       "first_seen_at": "2026-08-17T15:44:03.722743Z",
@@ -2081,6 +2088,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/atv-big-air-tour"
     },
+    "url:3c34f725209de7f2deca70d8bbe344de93fecf0bd2db083e8230fe1e4af1e097": {
+      "article_id": "apple-ml-research-0ef233c7",
+      "first_seen_at": "2026-12-16T22:39:47.771569Z",
+      "published_at": "2026-12-16T00:00:00Z",
+      "source": "apple-ml-research",
+      "url": "https://machinelearning.apple.com/research/photopeel-layer-decomposition"
+    },
     "url:3c4c0008e1f55ae08c68e1862ac37beab287c0ab9c1364fb6abe2005a037dde4": {
       "article_id": "aws-machine-learning-fd03adf8",
       "first_seen_at": "2026-09-11T18:37:35.354590Z",
@@ -2332,6 +2346,13 @@
       "published_at": "2026-10-26T17:15:14Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-retrieval-on-a-managed-amazon-bedrock-knowledge-base-with-cdk"
+    },
+    "url:426d0015ac9915237d670771b8358e1381d0be7482963a410ca2abd077a2e9fd": {
+      "article_id": "google-deepmind-1f562a23",
+      "first_seen_at": "2026-12-16T22:39:47.771569Z",
+      "published_at": "2026-12-16T20:03:38Z",
+      "source": "google-deepmind",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1"
     },
     "url:427c3156a62caeb103d1a7051883cd60dc06e7efba1f6897268d78047a55795b": {
       "article_id": "langchain-releases-7aaa38bf",
@@ -2610,6 +2631,13 @@
       "published_at": "2026-12-03T14:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/business/customer-stories/intuit"
+    },
+    "url:4cebee8e00bfdb0d777c3d233e5e45cf1edb306e3a08ed9decd6c5e5e63e66c5": {
+      "article_id": "google-deepmind-19095cf7",
+      "first_seen_at": "2026-12-16T22:39:47.771569Z",
+      "published_at": "2026-12-16T16:00:35Z",
+      "source": "google-deepmind",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium"
     },
     "url:4cf9df9198c3a0b2f2b5462f5b1f86fd4b0a4ba975aac7dde9c57995f783ada8": {
       "article_id": "mlcommons-1dd28cc8",
@@ -2967,6 +2995,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/sophos"
     },
+    "url:5721f67a5081697833db9dbb2ad23c7342b09a4191b359643b7a32071db3faa0": {
+      "article_id": "aws-machine-learning-79180fc4",
+      "first_seen_at": "2026-12-16T22:39:47.771569Z",
+      "published_at": "2026-12-16T20:36:31Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs"
+    },
     "url:57363b60fec23f24d81968a1d4ed0478460ae67ff8868c98a468949cf55c9f8c": {
       "article_id": "aws-machine-learning-d9fbe3a7",
       "first_seen_at": "2026-10-20T19:20:01.517723Z",
@@ -3099,6 +3134,13 @@
       "published_at": "2026-10-23T16:21:36Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-bayer-crop-science-built-an-agentic-decision-engine-on-amazon-bedrock-agentcore-with-aws-unified-operations"
+    },
+    "url:59bc889e8b95300072b5c59c9372646886efb24e4fc3e8613497e42a63c4465d": {
+      "article_id": "github-ai-ml-13795868",
+      "first_seen_at": "2026-12-16T22:39:47.771569Z",
+      "published_at": "2026-12-16T17:31:44Z",
+      "source": "github-ai-ml",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective"
     },
     "url:59f9e9a13d1d00a181f64ee5e45a1b7f634f45544f5c6132e9dbb6d1772171fd": {
       "article_id": "microsoft-ai-bb05ea26",
@@ -3394,12 +3436,26 @@
       "source": "openai-news",
       "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia"
     },
+    "url:620dd4cd8a62a45fc01006286f8cbbdfb502631e50be7feae1d5b4421f284360": {
+      "article_id": "openai-news-dd2ca629",
+      "first_seen_at": "2026-12-16T22:39:47.771569Z",
+      "published_at": "2026-12-16T00:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+    },
     "url:624979042481ff504b8cdd9f4fefd24e5c9226e8b96822c1d4945a834a37fbab": {
       "article_id": "hugging-face-a7333d02",
       "first_seen_at": "2026-08-07T21:58:33.543829Z",
       "published_at": "2026-08-07T17:53:32Z",
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/allenai/tutormoments"
+    },
+    "url:624afa75f327c5f9ad8d2e783491e81f73af930faf70006385593f6ceb7175d9": {
+      "article_id": "google-ai-aa084f83",
+      "first_seen_at": "2026-12-16T22:39:47.771569Z",
+      "published_at": "2026-12-16T16:00:00Z",
+      "source": "google-ai",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense"
     },
     "url:62e772e6623036cbd95f9284b4d1153d7fe6a111b9271ece9ae203b64f8d34b8": {
       "article_id": "microsoft-ai-f89e7814",
@@ -3483,6 +3539,13 @@
       "published_at": "2026-10-21T04:50:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data"
+    },
+    "url:653d71324fd85fc9536e35ceccb795dd1a93ab0da5c1b15353a9d17fab0f7f8e": {
+      "article_id": "aws-machine-learning-53c82157",
+      "first_seen_at": "2026-12-16T22:39:47.771569Z",
+      "published_at": "2026-12-16T16:43:51Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms"
     },
     "url:655235a8f0a364326aa02d01fe8ba212cba76276cd7455fe59ee7380dd90134c": {
       "article_id": "aws-machine-learning-99c45658",
@@ -6182,6 +6245,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-fanatics-betting-and-gaming-built-a-multi-agent-customer-support-system"
     },
+    "url:b274f631b75044d1dbb70e3427f1616c52486d86c86a46c8c014d10eb264a4e0": {
+      "article_id": "hugging-face-331f3b99",
+      "first_seen_at": "2026-12-16T22:39:47.771569Z",
+      "published_at": "2026-12-16T12:20:44Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+    },
     "url:b29cd02dde08de0185ebe86362fc84a82688c9b09094687ddda67ea37241ce12": {
       "article_id": "openai-news-46b2dbac",
       "first_seen_at": "2026-12-03T17:20:51.951796Z",
@@ -6790,6 +6860,13 @@
       "published_at": "2026-08-18T11:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/chatgpt-for-teens"
+    },
+    "url:c3e309e3b8bbac8e1bc1c0d2393ca1d8f36b42e7ee3ac29a13689d1212342bca": {
+      "article_id": "mlcommons-58733c35",
+      "first_seen_at": "2026-12-16T22:39:47.771569Z",
+      "published_at": "2026-12-16T15:36:00Z",
+      "source": "mlcommons",
+      "url": "https://mlcommons.org/2026/12/agentic-security-1-0-launch"
     },
     "url:c417f8e3d39d0b893c07541bfe85fce19056b39882f88193551609651d5af4ff": {
       "article_id": "openai-news-e9d57099",
@@ -7915,6 +7992,13 @@
       "published_at": "2026-09-30T01:13:14Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-expands-claude-model-availability-to-india-cross-region-inference"
+    },
+    "url:e3010c50a3fa0f6bb65850fda72d3222ff5f20447c996e93d3f39fab2a1701fc": {
+      "article_id": "aws-machine-learning-c53242cb",
+      "first_seen_at": "2026-12-16T22:39:47.771569Z",
+      "published_at": "2026-12-16T19:53:32Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock"
     },
     "url:e33f5124da4a462874f07dcf5c7e33b840c36d61f8d49129c2dd70fefa2b049b": {
       "article_id": "aws-machine-learning-44215391",

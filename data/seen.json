@@ -3100,6 +3100,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-bayer-crop-science-built-an-agentic-decision-engine-on-amazon-bedrock-agentcore-with-aws-unified-operations"
     },
+    "url:59f9e9a13d1d00a181f64ee5e45a1b7f634f45544f5c6132e9dbb6d1772171fd": {
+      "article_id": "microsoft-ai-bb05ea26",
+      "first_seen_at": "2026-12-16T14:30:20.673088Z",
+      "published_at": "2026-12-15T22:55:53Z",
+      "source": "microsoft-ai",
+      "url": "https://techcommunity.microsoft.com/blog/skills-hub-blog/this-is-hrs-moment-why-chief-people-officers-need-to-lead/4576050"
+    },
     "url:5a014341bc3fc0f1d8b6431c4e4adac34c7a9984ff7e1d40ed22dd094e75323f": {
       "article_id": "openai-news-732c7411",
       "first_seen_at": "2026-11-02T23:08:35.254956Z",
@@ -6245,6 +6252,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/from-portal-hopping-to-instant-answers-hemas-journey-with-mcp-and-amazon-bedrock"
     },
+    "url:b45e142bd3b860c83f7f6b94bcae50e8e7d3d9011005e48140635165bc82eb43": {
+      "article_id": "llama-cpp-releases-303db394",
+      "first_seen_at": "2026-12-16T14:30:20.673088Z",
+      "published_at": "2026-12-16T10:52:54Z",
+      "source": "llama-cpp-releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0"
+    },
     "url:b47584a6c89b5823261078d32badd815b1f54d913eae6bd6d311e89d60015b86": {
       "article_id": "aws-machine-learning-092005c2",
       "first_seen_at": "2026-11-14T10:34:00.019073Z",
@@ -6468,6 +6482,13 @@
       "published_at": "2026-11-23T17:04:52Z",
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-chroma%3D%3D1.2.0"
+    },
+    "url:b9e09e746230010f2793a56022ca4a67674d8a5290fa90343a9b77e1a738c035": {
+      "article_id": "openai-news-d3bb507c",
+      "first_seen_at": "2026-12-16T14:30:20.673088Z",
+      "published_at": "2026-12-16T00:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
     },
     "url:ba0fcf4e325b4115c73c9ef83ebd1ffebf008c30d8d75edc5ffce3b5226c5537": {
       "article_id": "google-deepmind-99a08ac8",

@@ -384,6 +384,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/openai-and-apa-partner-to-advance-responsible-ai"
     },
+    "url:0c990036e4da0f262e581d3c29ed480c26749452c5fc5aba734545f1f32b1448": {
+      "article_id": "aws-machine-learning-dd0ab398",
+      "first_seen_at": "2026-12-17T19:46:51.833280Z",
+      "published_at": "2026-12-17T16:02:12Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer"
+    },
     "url:0ca05117dff37c920736c0c682df0331c92f6f42bc6c48478f82dd9e6f4f469c": {
       "article_id": "aws-machine-learning-b1674166",
       "first_seen_at": "2026-11-12T21:51:36.485105Z",
@@ -621,6 +628,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/learn-teach-chatgpt-work-codex"
     },
+    "url:12be5a024826a8201fa215efd8ce9b8349d6c85f3f253f22ad163477164c3958": {
+      "article_id": "mistral-ai-16b9e6ff",
+      "first_seen_at": "2026-12-17T19:46:51.833280Z",
+      "published_at": "2026-12-17T12:00:06Z",
+      "source": "mistral-ai",
+      "url": "https://mistral.ai/news/mistral-5"
+    },
     "url:13747e6775fbfd487c23a07a131b8d0aacb631ca6ceb266b7779d6b1ec5c0ca3": {
       "article_id": "apple-ml-research-f53ea542",
       "first_seen_at": "2026-10-26T20:33:22.505611Z",
@@ -676,6 +690,13 @@
       "published_at": "2026-08-06T19:49:34Z",
       "source": "github-ai-ml",
       "url": "https://github.blog/ai-and-ml/github-copilot/a-guide-to-slash-commands-in-the-github-copilot-app"
+    },
+    "url:145442d4a06ecaa5333a183e0592e814e1cfb7fe6282acc3466bd79fd54e345d": {
+      "article_id": "mlcommons-738b9a88",
+      "first_seen_at": "2026-12-17T19:46:51.833280Z",
+      "published_at": "2026-12-17T15:44:00Z",
+      "source": "mlcommons",
+      "url": "https://mlcommons.org/2026/12/energy-benchmarking-for-ai-systems"
     },
     "url:1471104375f835f45826c33816d227db6fd6f7ca6dca486dfdda7b88a024c13c": {
       "article_id": "aws-machine-learning-7d592ecd",
@@ -1187,6 +1208,13 @@
       "published_at": "2026-11-05T02:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure"
+    },
+    "url:26040c66e29ca444920fb7a5c04f7a22c0c15d76e4eb6c75eb5519b7b2482ba2": {
+      "article_id": "hugging-face-1f50de67",
+      "first_seen_at": "2026-12-17T19:46:51.833280Z",
+      "published_at": "2026-12-17T19:24:18Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
     },
     "url:262bf506e3e1dae9622e476fb7031c3d2c8c25cde59e426baece687562b392ab": {
       "article_id": "openai-news-5e65a19c",
@@ -2333,6 +2361,13 @@
       "source": "google-ai",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-applications-science-people"
     },
+    "url:41ca1e71c1d1023b9e2cd0d5cb79fc1e61f924480c79ee382c3e66631c2c636d": {
+      "article_id": "hugging-face-cd99fefe",
+      "first_seen_at": "2026-12-17T19:46:51.833280Z",
+      "published_at": "2026-12-17T00:00:00Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/smolswarm"
+    },
     "url:41fb25a47d12d204a957e1afcc5f8bbcaa2e18e833e937826e6c4d8fb5abdfdb": {
       "article_id": "hugging-face-5dd040d8",
       "first_seen_at": "2026-10-20T19:20:01.517723Z",
@@ -2610,6 +2645,20 @@
       "published_at": "2026-09-11T16:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/cognition-devin-testing-with-astra"
+    },
+    "url:4b512fbdde871c84489d8811c5da92f5c57be4e208a7e12446d26b407b903db4": {
+      "article_id": "google-ai-27186d52",
+      "first_seen_at": "2026-12-17T19:46:51.833280Z",
+      "published_at": "2026-12-17T17:00:00Z",
+      "source": "google-ai",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed"
+    },
+    "url:4bec82c29a7bd808b9d772c54b8b69e98bdf29c51a3c3d9f74a4d031fba98070": {
+      "article_id": "aws-machine-learning-ab5f5c7c",
+      "first_seen_at": "2026-12-17T19:46:51.833280Z",
+      "published_at": "2026-12-17T18:31:34Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2"
     },
     "url:4c6292fc5ecba5f2e0a9084156b47d5dbe0a85c39204b9c1840be9eb7e97963a": {
       "article_id": "mistral-ai-2386bcd1",
@@ -3261,6 +3310,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training"
     },
+    "url:5c8eda3f0ea97798a8086c36bcf62f4d957edd995df8b75131ffff1615d77292": {
+      "article_id": "aws-machine-learning-59df55dc",
+      "first_seen_at": "2026-12-17T19:46:51.833280Z",
+      "published_at": "2026-12-17T16:07:20Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training"
+    },
     "url:5cbcf08e288841ac31de1b5b3153da3ea3539df7d3ee35168c9c6d5f6a1c686c": {
       "article_id": "hugging-face-f1ac7bcf",
       "first_seen_at": "2026-09-08T18:45:03.859334Z",
@@ -3588,6 +3644,13 @@
       "published_at": "2026-10-07T12:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/teens-learn-and-plan"
+    },
+    "url:669172bab176eec0eae978cc227b26e4bc7c5723b4e327d8a22b650a218861b4": {
+      "article_id": "aws-machine-learning-8e858cfe",
+      "first_seen_at": "2026-12-17T19:46:51.833280Z",
+      "published_at": "2026-12-17T18:12:48Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence"
     },
     "url:6694e80eb5a880520272d429b74a01b48c7441ae7644d059d79a6a652c333793": {
       "article_id": "langchain-releases-4423f1ae",
@@ -4118,6 +4181,13 @@
       "published_at": "2026-09-08T18:29:15Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-feature-store-introduces-updaterecord-for-feature-level-writes"
+    },
+    "url:78f8c504bb7bc87e0a2761dad1ef2fb445399ccbf573531d7b95bd787ed818bb": {
+      "article_id": "google-ai-38622408",
+      "first_seen_at": "2026-12-17T19:46:51.833280Z",
+      "published_at": "2026-12-17T17:00:00Z",
+      "source": "google-ai",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app"
     },
     "url:7948c39493cbd65ea48c44d8291ea8805b71fa184ba9ab468b25c600c015d072": {
       "article_id": "openai-news-2347a045",
@@ -4683,6 +4753,13 @@
       "source": "ollama-releases",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.35.0"
     },
+    "url:87588e29dd0215bb95082882e8f8943e5b40f01da21185517c89413cbfd11bd9": {
+      "article_id": "openai-news-4e87e1f7",
+      "first_seen_at": "2026-12-17T19:46:51.833280Z",
+      "published_at": "2026-12-17T17:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/global-post-election-report"
+    },
     "url:8772414765b134fe3b8873daf43a31b101922bac916843adc16c2c5fdd271500": {
       "article_id": "google-ai-739a2173",
       "first_seen_at": "2026-09-23T19:06:23.325697Z",
@@ -5227,6 +5304,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/introducing-businesses-chatgpt"
     },
+    "url:995fb32450b59999efcb1b63dc72ad74e35037f69a3138ec9a39de93a6c915b1": {
+      "article_id": "hugging-face-52380768",
+      "first_seen_at": "2026-12-17T19:46:51.833280Z",
+      "published_at": "2026-12-17T00:00:00Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+    },
     "url:996c88dfa31d64c0a9d691ce9aa9d84c870ff31a54172125d0220f44806491fe": {
       "article_id": "google-ai-be69e18b",
       "first_seen_at": "2026-11-02T23:08:35.254956Z",
@@ -5344,6 +5428,13 @@
       "published_at": "2026-11-04T20:47:50Z",
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.7.2"
+    },
+    "url:9c77a1b5e0b6291529fcce0bc511cee8606f260a55f12933d545b739e30106bd": {
+      "article_id": "google-ai-26c6d744",
+      "first_seen_at": "2026-12-17T19:46:51.833280Z",
+      "published_at": "2026-12-17T14:00:00Z",
+      "source": "google-ai",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026"
     },
     "url:9c7bb2a9ee64a00a950dbf3d08a75c8af671ca52d7818b9ad5bd3501742e6b3b": {
       "article_id": "aws-machine-learning-1f48fab9",
@@ -6650,6 +6741,13 @@
       "published_at": "2026-11-02T18:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties"
+    },
+    "url:bcf6caadcaa18453e47601ebb41e01a6129cb6189d96b649463501d06801dc46": {
+      "article_id": "aws-machine-learning-1c85005b",
+      "first_seen_at": "2026-12-17T19:46:51.833280Z",
+      "published_at": "2026-12-17T16:07:06Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference"
     },
     "url:bd1136d0fcfd6f1357de280adaee84cea07cc88c30626783f53af728070f9fc3": {
       "article_id": "hugging-face-c13ba280",
@@ -8377,6 +8475,13 @@
       "published_at": "2026-09-28T15:57:59Z",
       "source": "mistral-ai",
       "url": "https://mistral.ai/news/hallo-deutschland"
+    },
+    "url:ee706ac258555a120e8475b68f23cdcadeb1b7a9212ccbb7fa0c6f2ab183c2f1": {
+      "article_id": "hugging-face-f35ac25e",
+      "first_seen_at": "2026-12-17T19:46:51.833280Z",
+      "published_at": "2026-12-17T17:52:43Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
     },
     "url:ef37b1dfd26f981c9986358678fd6f3bda23d890b130f3a046185f258ae8e17e": {
       "article_id": "aws-machine-learning-9109bb18",

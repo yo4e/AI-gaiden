@@ -5847,6 +5847,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/greptile-code-review-codex-astra"
     },
+    "url:a9e79e8ade0e86345d99eb7803b195db109bd2bc6d873d25e1fa7caacd4c4258": {
+      "article_id": "openai-news-e302a4ec",
+      "first_seen_at": "2026-12-17T09:58:51.282639Z",
+      "published_at": "2026-12-17T00:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/business/customer-stories/perfectted"
+    },
     "url:a9f660862b14122b754b81c8b73ed12b4ae45c1ac84de6206c010c00eb55daad": {
       "article_id": "apple-ml-research-d497893e",
       "first_seen_at": "2026-10-08T20:43:18.129330Z",
@@ -7419,6 +7426,13 @@
       "published_at": "2026-11-10T16:56:36Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-tokenomics-data-lake"
+    },
+    "url:d43fb9f901ee73c09ce899d54376fbb99707f52a058087df538ec90298e5fae8": {
+      "article_id": "ollama-releases-dc112066",
+      "first_seen_at": "2026-12-17T09:58:51.282639Z",
+      "published_at": "2026-12-14T20:48:44Z",
+      "source": "ollama-releases",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23"
     },
     "url:d46886757902f8d6781075dd49cbef8ab3284ae69bc3fbfe2f38f4563882c695": {
       "article_id": "hugging-face-cf020a15",

@@ -1048,6 +1048,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/four-layers-of-context-engineering-for-production-ai-agents-how-deep-insight-applies-them-in-working-code"
     },
+    "url:2065b295ecbd951f65050d02fb2c99b34952ea0d189f98935f3c3f28c60d941e": {
+      "article_id": "aws-machine-learning-c9d2bc39",
+      "first_seen_at": "2026-12-18T09:44:53.294560Z",
+      "published_at": "2026-12-17T21:02:54Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick"
+    },
     "url:2081fd8810403c1a0211ecffee53b72f418536664714228771ed593eb426abb9": {
       "article_id": "aws-machine-learning-c33164f7",
       "first_seen_at": "2026-08-07T21:58:33.543829Z",
@@ -1510,6 +1517,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/fix-evaluation-bias-to-unlock-better-models-on-amazon-bedrock"
     },
+    "url:2ebb6b302b78412bf63f48ecc7b8c8a1eb53ea37940e871be5453fe6cb75dd4e": {
+      "article_id": "langchain-releases-7dda18b0",
+      "first_seen_at": "2026-12-18T09:44:53.294560Z",
+      "published_at": "2026-12-17T23:52:08Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11"
+    },
     "url:2ee55c894d54d6ef378cd7d1845a6619020ac025413730085d4544511aa3cd8a": {
       "article_id": "google-deepmind-5c4437d5",
       "first_seen_at": "2026-10-06T20:22:28.789262Z",
@@ -1782,6 +1796,13 @@
       "published_at": "2026-09-02T16:18:31Z",
       "source": "google-deepmind",
       "url": "https://deepmind.google/blog/introducing-gemini-3-8-flash-and-38-flash-cyber"
+    },
+    "url:358340926370d4863a29ba3749b4f101a7c1206b93b889a6727e8410674fd711": {
+      "article_id": "apple-ml-research-3af0f4c0",
+      "first_seen_at": "2026-12-18T09:44:53.294560Z",
+      "published_at": "2026-12-17T00:00:00Z",
+      "source": "apple-ml-research",
+      "url": "https://machinelearning.apple.com/research/relevance-gated-personalization"
     },
     "url:3592c2289faff55994bbf1d7c7ee2607b0798e9e58c202a26865e5cf03d94a1e": {
       "article_id": "aws-machine-learning-63000364",
@@ -5456,6 +5477,13 @@
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/allenai/olmoearth-infrastructure"
     },
+    "url:9cbec51ba202a55e26356e5dbc50e6db7504feb4f76bfbb4104aabe61d320022": {
+      "article_id": "github-ai-ml-ee274e03",
+      "first_seen_at": "2026-12-18T09:44:53.294560Z",
+      "published_at": "2026-12-17T23:34:10Z",
+      "source": "github-ai-ml",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day"
+    },
     "url:9d9823e93f22dcd61429d201f04c2608fbd34daff3296a2ba580357cd9a4a51c": {
       "article_id": "openai-news-63954794",
       "first_seen_at": "2026-12-09T01:20:09.241604Z",
@@ -6826,6 +6854,13 @@
       "source": "google-deepmind",
       "url": "https://deepmind.google/blog/proactive-cyber-defense-for-governments-and-enterprises"
     },
+    "url:bfb1dfb3f52ab1a91d7fdd0871062fb2734f12de87d09ce0f01850cc1da4fe99": {
+      "article_id": "hugging-face-d3298e2b",
+      "first_seen_at": "2026-12-18T09:44:53.294560Z",
+      "published_at": "2026-12-18T05:00:13Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+    },
     "url:c0364833b41073ca7c0ea92e6ee2f69465ad17ef62fa3529c77a9a8d4c268e7b": {
       "article_id": "openai-news-eb74926b",
       "first_seen_at": "2026-09-01T18:36:04.461318Z",
@@ -7251,6 +7286,13 @@
       "published_at": "2026-08-28T02:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/supporting-next-generation-ai-startups-thailand"
+    },
+    "url:cb20581f8fb6738195a873c390c035382a37a73e9330fe594778a9ce16c09055": {
+      "article_id": "apple-ml-research-54ee3e63",
+      "first_seen_at": "2026-12-18T09:44:53.294560Z",
+      "published_at": "2026-12-17T00:00:00Z",
+      "source": "apple-ml-research",
+      "url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding"
     },
     "url:cb20cf085ba2cd3e4a9283d11152d7d82fda80bc53462d18665276b7741df37d": {
       "article_id": "aws-machine-learning-e5b6397c",
@@ -8524,6 +8566,13 @@
       "published_at": "2026-08-31T18:56:12Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/build-multi-tenant-agentic-chat-applications-on-enterprise-data-with-amazon-bedrock-managed-knowledge-base"
+    },
+    "url:efb8eae1a318c68d6f5df4eace27130563baa559b40f7b0e9b54c86a96117b04": {
+      "article_id": "ollama-releases-ff0b8801",
+      "first_seen_at": "2026-12-18T09:44:53.294560Z",
+      "published_at": "2026-12-17T22:05:01Z",
+      "source": "ollama-releases",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24"
     },
     "url:f02e3585bdb4614bde3c2b0b9c9b5ad641dea0714490757d51910a7c80602a1b": {
       "article_id": "aws-machine-learning-a6662312",

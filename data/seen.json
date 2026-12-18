@@ -412,6 +412,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai"
     },
+    "url:0e5303179f5d39976e0206901a5abd29903238f565f66fcceaffbed0ba432548": {
+      "article_id": "github-ai-ml-e9bf9e63",
+      "first_seen_at": "2026-12-18T19:49:03.799260Z",
+      "published_at": "2026-12-18T16:00:00Z",
+      "source": "github-ai-ml",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning"
+    },
     "url:0e5fad3ca5f8a881acf7d04bb62a3859c2c74e88d36ad866cc1ffd77a9610def": {
       "article_id": "hugging-face-3a77341c",
       "first_seen_at": "2026-10-22T08:41:38.804028Z",
@@ -3191,6 +3198,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/deploy-and-evaluate-models-with-amazon-sagemaker-jumpstart"
     },
+    "url:59a3bc9939b05d6be576fd5ba5ef2c0e1ebd43a8bf11d7e72caa69cf3a495dc2": {
+      "article_id": "openai-news-b2b24059",
+      "first_seen_at": "2026-12-18T19:49:03.799260Z",
+      "published_at": "2026-12-18T08:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
     "url:59ac649abb99214213a2829dcf3cdcac0e1cacd07ea717051b9fe129a1f607d8": {
       "article_id": "aws-machine-learning-c38d3402",
       "first_seen_at": "2026-09-30T20:05:27.043874Z",
@@ -3680,6 +3694,13 @@
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3"
     },
+    "url:66fb6d5229406270ac698f41fe2c769164cefe2e00cc4513a5f6e72dce660e4e": {
+      "article_id": "aws-machine-learning-924213d7",
+      "first_seen_at": "2026-12-18T19:49:03.799260Z",
+      "published_at": "2026-12-18T18:44:55Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations"
+    },
     "url:67198745ebf529c8c209e54d56be0e93d5aabc176aa6799246283ea9d03a1b7a": {
       "article_id": "aws-machine-learning-6ff1e3ec",
       "first_seen_at": "2026-10-01T20:22:22.987634Z",
@@ -3770,6 +3791,13 @@
       "published_at": "2026-09-21T00:00:00Z",
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/tokenizers-v1"
+    },
+    "url:69748ed582278ac19b50f77da7481342db8340b5dcbeb1b8a9289c3c9e085552": {
+      "article_id": "hugging-face-4b52d443",
+      "first_seen_at": "2026-12-18T19:49:03.799260Z",
+      "published_at": "2026-12-18T00:00:00Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters"
     },
     "url:69854448ea9a16b5342c6b707b26e88ff58603602bede43187b62463d30f8d3e": {
       "article_id": "aws-machine-learning-072ca2ef",
@@ -3993,6 +4021,13 @@
       "published_at": "2026-11-11T01:07:19Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/introducing-kimi-k3-1-pro-on-amazon-bedrock"
+    },
+    "url:70a519cc995f4fd5ca802c93effb3b968c842b1c1d4baf6c06628d18e9066baf": {
+      "article_id": "aws-machine-learning-9988a9cf",
+      "first_seen_at": "2026-12-18T19:49:03.799260Z",
+      "published_at": "2026-12-18T18:17:12Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore"
     },
     "url:718617961cab3abcc8e8a05120222629543523589403679efbd4712495667d4b": {
       "article_id": "hugging-face-202c625e",
@@ -4802,6 +4837,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/deploy-frontier-ai-models-on-aws-trainium-with-sglang-neuron"
     },
+    "url:88243b2551bd3a7bd598ae39367eb34c85d84f73edfe6f007b0c220e0c760908": {
+      "article_id": "openai-news-d6312cdc",
+      "first_seen_at": "2026-12-18T19:49:03.799260Z",
+      "published_at": "2026-12-18T08:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
     "url:882596cbc7639eb42bf210ab4eea91363285a86aec67b5711dcb8d9b7dff3b7d": {
       "article_id": "openai-news-3787bbe6",
       "first_seen_at": "2026-10-02T19:58:45.453740Z",
@@ -4976,6 +5018,13 @@
       "published_at": "2026-12-02T15:06:47Z",
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+    },
+    "url:8e3588543d0830415f20a5485b2d862bedb787e868cc9477b79c91aec1eaf98d": {
+      "article_id": "aws-machine-learning-6ae92bc1",
+      "first_seen_at": "2026-12-18T19:49:03.799260Z",
+      "published_at": "2026-12-18T19:10:24Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock"
     },
     "url:8e6b1c07d0ac437b58100fdee9843adc06ea50c106339b955acb3268c9d0f688": {
       "article_id": "openai-news-f6aad89e",
@@ -6300,6 +6349,13 @@
       "published_at": "2026-10-21T13:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries"
+    },
+    "url:b137075ba3cb8fc229f93246ece9e5e1da9b7be78d9c5cacd40f1b306096a726": {
+      "article_id": "langchain-releases-600d0ed0",
+      "first_seen_at": "2026-12-18T19:49:03.799260Z",
+      "published_at": "2026-12-18T14:50:39Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.2"
     },
     "url:b1493241111afdbc5195ec11969e7a203e4621516a02f333109d8f6c9bb5758f": {
       "article_id": "aws-machine-learning-1c66759e",
@@ -7686,12 +7742,26 @@
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.6.13"
     },
+    "url:d801b737820d09b04985cbc7e986035b9eb5a6167fa0f9e58e8c6ee912316c3a": {
+      "article_id": "apple-ml-research-8eb7939f",
+      "first_seen_at": "2026-12-18T19:49:03.799260Z",
+      "published_at": "2026-12-18T00:00:00Z",
+      "source": "apple-ml-research",
+      "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models"
+    },
     "url:d830873f8917c725955eaf0808704d194cc8b20850de2a1c483ebd0905bb102f": {
       "article_id": "aws-machine-learning-6e87c997",
       "first_seen_at": "2026-09-08T18:45:03.859334Z",
       "published_at": "2026-09-08T17:03:20Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/govern-models-with-mlflow-and-amazon-sagemaker-ai-model-registry-sync-part-1"
+    },
+    "url:d83a856607b58afde171dc2794f487a0af217e3f32f1498bbb5796650755a056": {
+      "article_id": "openai-news-d70c66fe",
+      "first_seen_at": "2026-12-18T19:49:03.799260Z",
+      "published_at": "2026-12-18T00:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/market-beyond-your-means"
     },
     "url:d84a02b6fe9592f353c22829e75875b608cd1783c28b07b92ad5b9d3da4bbfbf": {
       "article_id": "google-ai-ed6928c2",

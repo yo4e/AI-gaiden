@@ -2813,6 +2813,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-benchling-secured-multi-tenant-ai-agents-with-amazon-bedrock-agentcore"
     },
+    "url:4f3661a5955767928c8c801bcc573ca9ebac4a3959326534f2cb0a4cb9808a3b": {
+      "article_id": "google-ai-24575190",
+      "first_seen_at": "2026-12-19T09:20:40.537071Z",
+      "published_at": "2026-12-18T16:00:00Z",
+      "source": "google-ai",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review"
+    },
     "url:4f379e8b58549775d4b2d8fc2d5035db0b7f5a44f382c97b5b9879b119c6b55b": {
       "article_id": "aws-machine-learning-8add611a",
       "first_seen_at": "2026-10-16T18:50:31.266995Z",
@@ -3323,6 +3330,13 @@
       "published_at": "2026-12-02T08:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+    },
+    "url:5bd559d3620895a8d14f1b8d6d49da251f77dd161633872d0d346daa4bad5349": {
+      "article_id": "openai-news-a50387ad",
+      "first_seen_at": "2026-12-19T09:20:40.537071Z",
+      "published_at": "2026-12-18T00:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
     },
     "url:5c3907356da7f745f17db19dcd41ed48579567790b5c66239aec34ab1dfc55f6": {
       "article_id": "aws-machine-learning-1d6cc266",
@@ -4878,6 +4892,13 @@
       "published_at": "2026-10-07T16:54:33Z",
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/LiquidAI/open-d1"
+    },
+    "url:88f5bfc0a828ea1a25fbd3dade3d11c31c145a64263a73f382c8a996f73bbf1b": {
+      "article_id": "openai-news-9b601773",
+      "first_seen_at": "2026-12-19T09:20:40.537071Z",
+      "published_at": "2026-12-18T11:30:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
     },
     "url:891b7e0bbf66f86d27b770f3dc53e0fbecfc246eeadf29503262f6d9c70adad7": {
       "article_id": "openai-news-2074667e",
@@ -7335,6 +7356,13 @@
       "published_at": "2026-08-11T14:45:00Z",
       "source": "mlcommons",
       "url": "https://mlcommons.org/2026/08/benchmark-is-worth-trusting"
+    },
+    "url:cafa28babd98a68fd2cb6f83841fc1d7e16563efa689b10a0551cb830f073b84": {
+      "article_id": "openai-news-8bafc71a",
+      "first_seen_at": "2026-12-19T09:20:40.537071Z",
+      "published_at": "2026-12-18T00:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/business/customer-stories/qodo"
     },
     "url:cb1db0d5c74b6e9eeb890e2ee46bb06c7f0b7f7e54363ac96a62606a772bbfa5": {
       "article_id": "openai-news-edb1d2d6",

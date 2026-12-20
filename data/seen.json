@@ -6805,6 +6805,13 @@
       "source": "llama-cpp-releases",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.0.0"
     },
+    "url:bbb8c416511fd2aa7a013e3620361fc255a791083e439f5c3213ec42c57cad58": {
+      "article_id": "ollama-releases-0282ad5c",
+      "first_seen_at": "2026-12-20T09:29:17.538659Z",
+      "published_at": "2026-12-19T09:09:59Z",
+      "source": "ollama-releases",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25"
+    },
     "url:bbd492caba72ca544b8bac3280d7afac87555fa4b30c0b12388bcfae24236fa4": {
       "article_id": "openai-news-7e9a1fc0",
       "first_seen_at": "2026-11-06T11:00:29.770083Z",

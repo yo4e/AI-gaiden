@@ -1901,6 +1901,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/research-acceleration-view-inside-openai"
     },
+    "url:3793e09f726b287101e30198afef5ea2fb60bdf7a0edbb40e313aceb643f3466": {
+      "article_id": "langchain-releases-d077d564",
+      "first_seen_at": "2026-12-21T10:44:47.866473Z",
+      "published_at": "2026-12-21T06:45:44Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.6"
+    },
     "url:37a8e4c6f059815446f80c338d77d660767530e94e96a1afc688a634620287ce": {
       "article_id": "aws-machine-learning-43af4ab0",
       "first_seen_at": "2026-11-12T11:24:17.722385Z",
@@ -2590,6 +2597,13 @@
       "published_at": "2026-09-02T18:14:17Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/trinity-agentic-ai-powered-transition-planning-for-students-with-disabilities"
+    },
+    "url:49001b929fb3f46beeb0dc2d72a64455b8e248d3b19f07ce411e5be0feb3a55a": {
+      "article_id": "langchain-releases-3af51b95",
+      "first_seen_at": "2026-12-21T10:44:47.866473Z",
+      "published_at": "2026-12-21T06:50:01Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1"
     },
     "url:4922ca6fb0dd92994c349853518621d0422aac137e6c9a194fc01e08fc5408aa": {
       "article_id": "openai-news-4dbfb614",
@@ -5722,6 +5736,13 @@
       "source": "mlcommons",
       "url": "https://mlcommons.org/2026/11/ailuminate-jailbreak-2026-official-results"
     },
+    "url:a1c54b8a7efd3b1c8243804063676c1f89136713c8e9a8ad15ba4089bed4d1a3": {
+      "article_id": "langchain-releases-b90ca790",
+      "first_seen_at": "2026-12-21T10:44:47.866473Z",
+      "published_at": "2026-12-21T06:56:23Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.3"
+    },
     "url:a1d018f16fad79f97456f75bff3df416e35d9a73410b1735dcbcc9bb4c30fb83": {
       "article_id": "hugging-face-6043e960",
       "first_seen_at": "2026-09-15T19:03:12.107388Z",
@@ -7147,6 +7168,13 @@
       "published_at": "2026-12-11T19:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    "url:c532d4158951c1a63690411dbbb636fa0abe1ac26bad6f062330fd7db7279b34": {
+      "article_id": "langchain-releases-10979a85",
+      "first_seen_at": "2026-12-21T10:44:47.866473Z",
+      "published_at": "2026-12-21T06:51:34Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.2"
     },
     "url:c59142aad3a717b875d2006884606848f9530a186a95383c4c7e572935374417": {
       "article_id": "github-ai-ml-d16d265a",
@@ -8866,6 +8894,13 @@
       "published_at": "2026-12-15T19:22:56Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer"
+    },
+    "url:f4ad637331e3f3fe62f09137abd679351bd66fd6241078d70630c7c4ae72736b": {
+      "article_id": "langchain-releases-0e01e42b",
+      "first_seen_at": "2026-12-21T10:44:47.866473Z",
+      "published_at": "2026-12-21T06:57:56Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openrouter%3D%3D0.3.1"
     },
     "url:f4b333ddf552aaba782a11af3482df1c9c05c8d02e535e87f863a6df22ad0821": {
       "article_id": "apple-ml-research-cc2d66ab",

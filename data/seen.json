@@ -398,6 +398,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-natera-designed-an-agentic-ai-system-for-lab-ops-with-amazon-bedrock-agentcore"
     },
+    "url:0cad844ca666f567bbbd069db77b24c1f07f020d87dab7c4de85b365d6ae2337": {
+      "article_id": "aws-machine-learning-939fd350",
+      "first_seen_at": "2026-12-21T22:39:57.333593Z",
+      "published_at": "2026-12-21T19:48:44Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore"
+    },
     "url:0ce62f77c11c71b3afdc72d0e3dcbb2abd52b36ba09b3041d21be8e565d54ded": {
       "article_id": "langchain-releases-6e24bf4d",
       "first_seen_at": "2026-11-02T23:08:35.254956Z",
@@ -2479,6 +2486,13 @@
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.7.6"
     },
+    "url:446ffdd3202a17c57ae8693bda3e6d6d9657f7ed4f613fc3541b1dcf54cee1b3": {
+      "article_id": "openai-news-27d1e839",
+      "first_seen_at": "2026-12-21T22:39:57.333593Z",
+      "published_at": "2026-12-21T06:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/gpt-ada-physics"
+    },
     "url:448701fe99745f6407d1f9b23e42fccd2eb4024678bc0261d1b932b6823732fb": {
       "article_id": "vllm-releases-cc278a70",
       "first_seen_at": "2026-09-11T08:07:55.145306Z",
@@ -2953,6 +2967,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/deploy-decision-models-with-llama-cpp-on-amazon-sagemaker-ai"
     },
+    "url:52890464b930b8e67fe19c59a1fa2cc44da6553cc815283b74f3861ec4517c8c": {
+      "article_id": "hugging-face-010cb0ec",
+      "first_seen_at": "2026-12-21T22:39:57.333593Z",
+      "published_at": "2026-12-21T17:08:49Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+    },
     "url:52b80abd4e046c041ffbe2a48399ded2b227e51686189386944c8dd9b0045fd6": {
       "article_id": "openai-news-336cbdca",
       "first_seen_at": "2026-09-23T19:06:23.325697Z",
@@ -3064,6 +3085,13 @@
       "published_at": "2026-11-09T12:34:29Z",
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts"
+    },
+    "url:55fe23636d6382f573530d0427933e4fa1b1720bec9b6658b310e25a820681c2": {
+      "article_id": "github-ai-ml-702f13d1",
+      "first_seen_at": "2026-12-21T22:39:57.333593Z",
+      "published_at": "2026-12-21T17:30:16Z",
+      "source": "github-ai-ml",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98"
     },
     "url:55ff14dc4213127df72a8039620109cd467ed21c91f1958dfd8ce815a783074c": {
       "article_id": "openai-news-a1f2e5e7",
@@ -3750,6 +3778,13 @@
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/allenai/olmoearth-v1-3"
     },
+    "url:67626c11204e8ab4f9dea6b14845afa606a4e6a87b259e3358b0e833a76e48a5": {
+      "article_id": "hugging-face-b0fb3e5f",
+      "first_seen_at": "2026-12-21T22:39:57.333593Z",
+      "published_at": "2026-12-21T18:12:39Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+    },
     "url:67672a694e389b29af5588bf1be29a978063408e3c6a0262fcadf6da500500d7": {
       "article_id": "openai-news-d2414c2e",
       "first_seen_at": "2026-11-13T11:07:38.888044Z",
@@ -3819,6 +3854,13 @@
       "published_at": "2026-09-21T00:00:00Z",
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/tokenizers-v1"
+    },
+    "url:695ac4b79f5277eca554c958eda5e4c8b6c03c5f01af94770c3a9c145b6fa9c2": {
+      "article_id": "aws-machine-learning-3fc4bf3a",
+      "first_seen_at": "2026-12-21T22:39:57.333593Z",
+      "published_at": "2026-12-21T21:20:55Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation"
     },
     "url:69748ed582278ac19b50f77da7481342db8340b5dcbeb1b8a9289c3c9e085552": {
       "article_id": "hugging-face-4b52d443",
@@ -4085,6 +4127,13 @@
       "source": "google-deepmind",
       "url": "https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech"
     },
+    "url:72c47037205f9b44b2f5ea94c7cf421d82ade86c6632f0fe0d686f06bfa9523e": {
+      "article_id": "github-ai-ml-329bf607",
+      "first_seen_at": "2026-12-21T22:39:57.333593Z",
+      "published_at": "2026-12-21T16:00:00Z",
+      "source": "github-ai-ml",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day"
+    },
     "url:7322241f50811c86635013fca1c2dec777d6bc59ec939d3fe261730326e52f31": {
       "article_id": "aws-machine-learning-e13e9060",
       "first_seen_at": "2026-09-22T18:58:12.681575Z",
@@ -4210,6 +4259,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-decathlon-runs-demand-forecasting-at-scale-with-chronos-2"
     },
+    "url:7686e777aa8296aa1571d7e93b061b4f5ec97fd32b95b687915d7522fbb78ff2": {
+      "article_id": "openai-news-fb06ff77",
+      "first_seen_at": "2026-12-21T22:39:57.333593Z",
+      "published_at": "2026-12-21T05:44:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/next-generation-game-development"
+    },
     "url:76900827bd8bbfff398d6c8f0aa43bfe18128f59d845a59bc4f3689b51e7e07d": {
       "article_id": "google-deepmind-bc028812",
       "first_seen_at": "2026-08-21T15:50:46.094889Z",
@@ -4321,6 +4377,13 @@
       "published_at": "2026-09-28T19:00:00Z",
       "source": "google-ai",
       "url": "https://blog.google/innovation-and-ai/technology/ai/winner-future-vision-xprize"
+    },
+    "url:7bcfd617ed679f324479c874c8106c8fb58a3e78411c4a1ce2c7e5aeac096ccf": {
+      "article_id": "openai-news-1a08e9dc",
+      "first_seen_at": "2026-12-21T22:39:57.333593Z",
+      "published_at": "2026-12-21T00:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
     },
     "url:7be6888ac74d2b888c766ff4bfafc10a5b230bef5b5a5a4190d3bc81a0290469": {
       "article_id": "github-ai-ml-d665bf7f",
@@ -5408,6 +5471,13 @@
       "published_at": "2026-11-10T10:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/introducing-businesses-chatgpt"
+    },
+    "url:9935b53850acd7226995d22619fd9ce2acbb4a5531c178cd8544a5366a4230f1": {
+      "article_id": "openai-news-8e5fe18e",
+      "first_seen_at": "2026-12-21T22:39:57.333593Z",
+      "published_at": "2026-12-21T14:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/voyager"
     },
     "url:995fb32450b59999efcb1b63dc72ad74e35037f69a3138ec9a39de93a6c915b1": {
       "article_id": "hugging-face-52380768",
@@ -6756,6 +6826,13 @@
       "source": "openai-news",
       "url": "https://openai.com/business/customer-stories/gondola"
     },
+    "url:b99044d568ce43858f3dab34c9ee98399cbe5908c3186ef5b17a7b6c76d370cb": {
+      "article_id": "aws-machine-learning-ca815770",
+      "first_seen_at": "2026-12-21T22:39:57.333593Z",
+      "published_at": "2026-12-21T19:01:49Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making"
+    },
     "url:b992d9456985040d491606da27c513eeeaeeaa8acd98e25c1216e4239799caf5": {
       "article_id": "langchain-releases-1950af7e",
       "first_seen_at": "2026-12-04T22:33:35.785511Z",
@@ -7609,6 +7686,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/abnormal-ai-amazon-bedrock-agentcore-for-agentic-email-security-at-scale"
     },
+    "url:d2096e0d252338baf69f76d380bcd19023702156ed59d8e21042f143c8acc525": {
+      "article_id": "aws-machine-learning-872a4b62",
+      "first_seen_at": "2026-12-21T22:39:57.333593Z",
+      "published_at": "2026-12-21T19:00:09Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift"
+    },
     "url:d21068479952e40383665c65fe6b8de94dbcd998c34b8b8d4618ffe8cce61e93": {
       "article_id": "hugging-face-594dfa9d",
       "first_seen_at": "2026-08-25T16:04:07.812904Z",
@@ -8132,6 +8216,13 @@
       "published_at": "2026-08-03T07:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/continuous-voice-interaction-with-gpt-live"
+    },
+    "url:df07f0946063f670d3a1e6a095c63afa1f64899ac0c54fa177a14594ca890f75": {
+      "article_id": "aws-machine-learning-b9556a95",
+      "first_seen_at": "2026-12-21T22:39:57.333593Z",
+      "published_at": "2026-12-21T19:58:28Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws"
     },
     "url:df3be113c8aed13fbadf7f5fd23bf1c3fea1d6aa84ef1d6c6b80d5e4f468adf1": {
       "article_id": "hugging-face-83093700",
@@ -8901,6 +8992,13 @@
       "published_at": "2026-12-21T06:57:56Z",
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openrouter%3D%3D0.3.1"
+    },
+    "url:f4ae65540302e79dac62dbcb9c3e6bfc67c8d4fa03fd84d4ebde28f738356104": {
+      "article_id": "google-ai-7125f747",
+      "first_seen_at": "2026-12-21T22:39:57.333593Z",
+      "published_at": "2026-12-21T16:00:00Z",
+      "source": "google-ai",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026"
     },
     "url:f4b333ddf552aaba782a11af3482df1c9c05c8d02e535e87f863a6df22ad0821": {
       "article_id": "apple-ml-research-cc2d66ab",

@@ -5096,6 +5096,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/implement-vector-prompt-document-classification-using-amazon-bedrock"
     },
+    "url:8d12fe1fc95325c9ac779a82c7bd648a4ca2ab4ace7dea8f1c24b7b5dba52770": {
+      "article_id": "openai-news-cdb88aa3",
+      "first_seen_at": "2026-12-22T10:23:29.532390Z",
+      "published_at": "2026-12-21T00:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+    },
     "url:8d45898e533e591d4241f4c1821bbb7b4d6f05ca764b796c7fbe29eb68dd7bc4": {
       "article_id": "openai-news-144aea81",
       "first_seen_at": "2026-10-13T20:43:12.907993Z",

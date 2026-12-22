@@ -147,6 +147,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/openai-aws-reinvent-2026"
     },
+    "url:05d43112a359f656bda6ca9d4fed0222e6537ce938af21930044557f2857e94f": {
+      "article_id": "aws-machine-learning-cd3ad977",
+      "first_seen_at": "2026-12-22T20:53:08.596346Z",
+      "published_at": "2026-12-22T16:48:34Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore"
+    },
     "url:05eeb3dab00fd81284bba0e20db85e14dd413e44629491b30772f23bfddd59ec": {
       "article_id": "aws-machine-learning-b7b45239",
       "first_seen_at": "2026-08-20T04:02:19.864644Z",
@@ -1384,6 +1391,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/deploying-real-time-personalized-speech-with-qwen3-tts-on-amazon-sagemaker-ai"
     },
+    "url:2a519ed88fc78ce24f5d64470dd48d94931856e6c753565f64d2bd0271bd806d": {
+      "article_id": "mistral-ai-fb4face0",
+      "first_seen_at": "2026-12-22T20:53:08.596346Z",
+      "published_at": "2026-12-22T12:00:42Z",
+      "source": "mistral-ai",
+      "url": "https://mistral.ai/news/mistral-discovery"
+    },
     "url:2a6cebce8bbe51f31cac241d7af0406839343349b035126ab5fde37bf2de4240": {
       "article_id": "langchain-releases-9507fb85",
       "first_seen_at": "2026-10-14T19:27:31.987048Z",
@@ -1963,6 +1977,13 @@
       "source": "google-ai",
       "url": "https://blog.google/products-and-platforms/products/search/ai-mode-real-world-tips"
     },
+    "url:389e577095550bbb4c6cefe7dd45f7fe070dcfe5259e4d19ef82f8250d3acc1a": {
+      "article_id": "aws-machine-learning-f8861ae7",
+      "first_seen_at": "2026-12-22T20:53:08.596346Z",
+      "published_at": "2026-12-22T19:42:53Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge"
+    },
     "url:38a73038f401258c1101cee1b87d010cae924cf6e06991abb42f655846d02772": {
       "article_id": "aws-machine-learning-1f6aee07",
       "first_seen_at": "2026-11-16T23:45:55.463910Z",
@@ -2263,6 +2284,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-sagemaker-jumpstart-model-leaderboard"
     },
+    "url:3f94d2f1a037b3feaae9c80967d907b44cf84f1ee0280dfe1dbe1424028ded7a": {
+      "article_id": "apple-ml-research-2dc32e9c",
+      "first_seen_at": "2026-12-22T20:53:08.596346Z",
+      "published_at": "2026-12-22T00:00:00Z",
+      "source": "apple-ml-research",
+      "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever"
+    },
     "url:3fcefd9c665fb2c2484965cf43548bc94be5c40db4dc345287024e6c77f2703e": {
       "article_id": "openai-news-ef99459d",
       "first_seen_at": "2026-09-23T08:39:33.148997Z",
@@ -2304,6 +2332,13 @@
       "published_at": "2026-12-10T17:02:23Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore"
+    },
+    "url:405742c61e44c0a92470f34c5a546b76f8721ac0a55914d2845d359b0e8a99e0": {
+      "article_id": "google-deepmind-c279a61d",
+      "first_seen_at": "2026-12-22T20:53:08.596346Z",
+      "published_at": "2026-12-22T14:02:46Z",
+      "source": "google-deepmind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
     },
     "url:4094d4340f9e66f9e2fcbdf55d52c8459c6b02d6daa5c6c2ae592ebcd92aa22f": {
       "article_id": "openai-news-14372fd1",
@@ -2576,6 +2611,13 @@
       "published_at": "2026-11-05T17:00:00Z",
       "source": "google-ai",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash"
+    },
+    "url:485b3725f878d0a2ea3e616c21dc54c943f5e826eea4820477d087db0ee87d58": {
+      "article_id": "openai-news-600cb3f1",
+      "first_seen_at": "2026-12-22T20:53:08.596346Z",
+      "published_at": "2026-12-22T19:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
     },
     "url:4862f3d2c68fb1ad680a585cc64e80bc967fc99b89a1e7fef84c985e61d958c6": {
       "article_id": "openai-news-ee3bbaa3",
@@ -5687,6 +5729,13 @@
       "source": "ollama-releases",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.16"
     },
+    "url:9e7f9c1012a5e4fc6a25fef455b8139782c93e757438be8442311a9771040189": {
+      "article_id": "langchain-releases-ffb14ad4",
+      "first_seen_at": "2026-12-22T20:53:08.596346Z",
+      "published_at": "2026-12-22T16:07:02Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3"
+    },
     "url:9e85afc27f696ecfd4752d3e515237b7f45d0201a5d3b9043b939e47c3dad7a2": {
       "article_id": "aws-machine-learning-f47cde8b",
       "first_seen_at": "2026-12-11T19:43:53.361640Z",
@@ -5931,6 +5980,13 @@
       "published_at": "2026-10-07T15:46:49Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/automate-remediation-post-aws-devops-agent-investigation"
+    },
+    "url:a4b0cfc676150df2c71d5ff23861e0d78d173cdff1247201b1fc415d5aadc5a4": {
+      "article_id": "github-ai-ml-e345c6c2",
+      "first_seen_at": "2026-12-22T20:53:08.596346Z",
+      "published_at": "2026-12-22T16:00:00Z",
+      "source": "github-ai-ml",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream"
     },
     "url:a50effc579949c7646c13737d86c56aa19b241f0915ff56cb742177f552f4f68": {
       "article_id": "aws-machine-learning-7d0be8ef",
@@ -6700,6 +6756,13 @@
       "source": "google-ai",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026"
     },
+    "url:b633fb25d60ca413c03ee85cad6f669c375e48f889111437be72344baec5e408": {
+      "article_id": "aws-machine-learning-eacc6646",
+      "first_seen_at": "2026-12-22T20:53:08.596346Z",
+      "published_at": "2026-12-22T19:38:45Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey"
+    },
     "url:b6756c0a180ee554226c332b456c2b3fe634b3c508ea217138686c0c0ae92870": {
       "article_id": "openai-news-6cb9d8ec",
       "first_seen_at": "2026-10-17T07:52:50.310038Z",
@@ -6958,6 +7021,13 @@
       "published_at": "2026-11-02T18:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties"
+    },
+    "url:bcb138e2775990be6991134609da10ff5fd28a9a6e2fe1ffd80cf02ee21f8f94": {
+      "article_id": "openai-news-b84a790e",
+      "first_seen_at": "2026-12-22T20:53:08.596346Z",
+      "published_at": "2026-12-22T12:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/openai-safety-cases-update"
     },
     "url:bcf6caadcaa18453e47601ebb41e01a6129cb6189d96b649463501d06801dc46": {
       "article_id": "aws-machine-learning-1c85005b",
@@ -8832,6 +8902,13 @@
       "published_at": "2026-11-18T19:54:56Z",
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin"
+    },
+    "url:f0d10c2831494cc6f6aca0519122e5f3c7f2b5e8c8aa8a4f5951100695989330": {
+      "article_id": "openai-news-75ee3c5a",
+      "first_seen_at": "2026-12-22T20:53:08.596346Z",
+      "published_at": "2026-12-22T00:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada"
     },
     "url:f0dc85dcc6d3444f6482829995f5a83e6fdb56513a353598d7cfc58189cd6756": {
       "article_id": "google-deepmind-1ab7f4ff",

@@ -4155,6 +4155,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore"
     },
+    "url:70d83c168d3642932b57ea71e890f1dc4146a221e6fc2105ed5df525a3a916b2": {
+      "article_id": "aws-machine-learning-3983764d",
+      "first_seen_at": "2026-12-23T20:45:15.857214Z",
+      "published_at": "2026-12-23T16:21:50Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration"
+    },
     "url:718617961cab3abcc8e8a05120222629543523589403679efbd4712495667d4b": {
       "article_id": "hugging-face-202c625e",
       "first_seen_at": "2026-10-29T20:21:15.611725Z",
@@ -4454,6 +4461,13 @@
       "published_at": "2026-10-26T17:56:58Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/fleet-wide-computer-vision-lifecycle-at-the-edge-with-sagemaker-sdk-v3"
+    },
+    "url:7c825765ca7384c2b9af201f68bd5efbdd9876541cc1cb4a1dab276e2f15b384": {
+      "article_id": "openai-news-e799365e",
+      "first_seen_at": "2026-12-23T20:45:15.857214Z",
+      "published_at": "2026-12-23T00:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/animating-worlds"
     },
     "url:7ca95df875c0ffa18ab1a448f39ec1709de7ee062e78bef78d3d8f520b536b0d": {
       "article_id": "google-deepmind-228ca71c",

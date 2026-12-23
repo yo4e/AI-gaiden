@@ -1090,6 +1090,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/the-den-family-social"
     },
+    "url:216f30a3fac952d30efe8d069ed547b3538136eaf697b6f3a4edf5a1ec4f53d0": {
+      "article_id": "aws-machine-learning-4bdd409d",
+      "first_seen_at": "2026-12-23T10:15:17.219466Z",
+      "published_at": "2026-12-22T23:03:22Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock"
+    },
     "url:21baa3a3dd6fd4ff7e596c62423a06d9cad3fd4a1c25db01d0cd834e26bd4c8b": {
       "article_id": "hugging-face-85073e73",
       "first_seen_at": "2026-12-09T01:20:09.241604Z",
@@ -3861,6 +3868,13 @@
       "published_at": "2026-11-13T14:05:22Z",
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1"
+    },
+    "url:68528b694e405a53ce2f98b40bf51ce1afb6f133c48a7308c8082342a822b83b": {
+      "article_id": "aws-machine-learning-ed63de68",
+      "first_seen_at": "2026-12-23T10:15:17.219466Z",
+      "published_at": "2026-12-22T23:26:22Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai"
     },
     "url:6852b0c2f6764cdd54ca8d43d88cf87ce6d73ea21323017a9b09f1d3d5d781d1": {
       "article_id": "hugging-face-0f9d6495",
@@ -7595,6 +7609,13 @@
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/hub-gcp-marketplace"
     },
+    "url:cb9bb8557ff3099be40b7033e4652c7fe4245059beac9724ec83ecdade024496": {
+      "article_id": "aws-machine-learning-7ebdc824",
+      "first_seen_at": "2026-12-23T10:15:17.219466Z",
+      "published_at": "2026-12-22T21:40:14Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore"
+    },
     "url:cb9d353d00004b4139732ab4afd6fe6104e09ec06b9a6e0c93e8533ba14eb6ad": {
       "article_id": "aws-machine-learning-096fb74c",
       "first_seen_at": "2026-08-25T04:03:45.951557Z",
@@ -8916,6 +8937,13 @@
       "published_at": "2026-08-27T12:59:16Z",
       "source": "google-deepmind",
       "url": "https://deepmind.google/blog/piloting-the-worlds-first-double-blind-ai-evaluations"
+    },
+    "url:f104d5e32f2602b08381d72623853b32aa31729e0eb3f7ea888ecd2fad8d238f": {
+      "article_id": "aws-machine-learning-4708a695",
+      "first_seen_at": "2026-12-23T10:15:17.219466Z",
+      "published_at": "2026-12-22T22:45:37Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock"
     },
     "url:f188a766e989cb0e3cad70ec94cc816ab56f273a8b21c7449dc4d09aef7d2e3d": {
       "article_id": "apple-ml-research-5a26d0de",

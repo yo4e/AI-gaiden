@@ -2925,6 +2925,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
     },
+    "url:4fab33da78714cc20d4d123fce384cd72a33a76d263d67cd14414a13e7cb4e74": {
+      "article_id": "openai-news-5677702b",
+      "first_seen_at": "2026-12-24T10:32:05.609007Z",
+      "published_at": "2026-12-23T00:00:00Z",
+      "source": "openai-news",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    },
     "url:4fc56175fe1737a351bc315777a9833ce207af71356214c77fe512b758f8de9b": {
       "article_id": "aws-machine-learning-dc9c57e3",
       "first_seen_at": "2026-09-08T18:45:03.859334Z",
@@ -3735,6 +3742,13 @@
       "published_at": "2026-10-21T04:50:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data"
+    },
+    "url:653960bd3bfae658c0f533ff115ae482bbcc53b8dd03452d23dcdda5c5f7345e": {
+      "article_id": "aws-machine-learning-2e57072d",
+      "first_seen_at": "2026-12-24T10:32:05.609007Z",
+      "published_at": "2026-12-23T23:54:25Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick"
     },
     "url:653d71324fd85fc9536e35ceccb795dd1a93ab0da5c1b15353a9d17fab0f7f8e": {
       "article_id": "aws-machine-learning-53c82157",
@@ -5025,6 +5039,13 @@
       "published_at": "2026-11-17T20:39:43Z",
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.1"
+    },
+    "url:88968487788986926ec32f8658e798d14b97603360d1cb50bd598055fe9a3eb3": {
+      "article_id": "aws-machine-learning-42dfbe36",
+      "first_seen_at": "2026-12-24T10:32:05.609007Z",
+      "published_at": "2026-12-23T21:52:19Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai"
     },
     "url:88bd06d7e0e9b82f43a3c7b49740216e6a1dfae7affc60d91ec0a4415c5ccb91": {
       "article_id": "hugging-face-ecd38770",
@@ -8895,6 +8916,13 @@
       "published_at": "2026-11-17T21:11:51Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-real-time-endpoints-now-support-kv-cache-aware-routing"
+    },
+    "url:efa8d64e48766e1a38c33817171c9bc1eea2a17279262dc2d02811b50fc18e61": {
+      "article_id": "aws-machine-learning-710e42c4",
+      "first_seen_at": "2026-12-24T10:32:05.609007Z",
+      "published_at": "2026-12-24T01:38:04Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore"
     },
     "url:efabfc507247c9d223c0f258f4cfc916d88aad158419e5c955209a9636889223": {
       "article_id": "aws-machine-learning-8416b7b0",

@@ -7414,6 +7414,13 @@
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/phonon-tts"
     },
+    "url:c65fdced01abb5267a566f1d38da22b5812c2e5cb68a269d436b7685064162a1": {
+      "article_id": "vllm-releases-2ed869c4",
+      "first_seen_at": "2026-12-25T10:42:17.747206Z",
+      "published_at": "2026-12-25T10:21:27Z",
+      "source": "vllm-releases",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0"
+    },
     "url:c66ed5d68a420ac4314ff9a9de372dd3d7dde72a7e914e947b757f3f67d6a39c": {
       "article_id": "apple-ml-research-c9aef1f4",
       "first_seen_at": "2026-09-17T08:43:50.565657Z",
@@ -8895,6 +8902,13 @@
       "published_at": "2026-08-26T00:00:00Z",
       "source": "apple-ml-research",
       "url": "https://machinelearning.apple.com/research/idea-prune-pipeline"
+    },
+    "url:ef6d24433fd1899acf5632c9c8996cb426fbcfda45b23271dd0368b7202531d6": {
+      "article_id": "ollama-releases-e415bbca",
+      "first_seen_at": "2026-12-25T10:42:17.747206Z",
+      "published_at": "2026-12-24T04:43:37Z",
+      "source": "ollama-releases",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26"
     },
     "url:ef6fcf6d714056936db6db7124c7ced7e60591ae71e2f228853f553c38ab02fc": {
       "article_id": "ollama-releases-37adb656",

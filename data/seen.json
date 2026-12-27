@@ -8525,6 +8525,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-tamnoon-built-ai-powered-cloud-security-remediation-with-amazon-bedrock"
     },
+    "url:e36f690d84a54e22ada311708f8aaf9b97316ddaab0a0907282774ef2a003ef7": {
+      "article_id": "langchain-releases-1f41395a",
+      "first_seen_at": "2026-12-27T10:25:40.067126Z",
+      "published_at": "2026-12-26T22:43:08Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7"
+    },
     "url:e3b34c50ac1a4b34e15e1025860c0e252e47d34d00fcb0fd6029cbe5550f875e": {
       "article_id": "aws-machine-learning-d5d2b2d5",
       "first_seen_at": "2026-12-01T05:51:17.913240Z",

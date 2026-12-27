@@ -3660,6 +3660,13 @@
       "source": "google-ai",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense"
     },
+    "url:626a9cf1fa76876d35b8ec4fccc917817e5db7dedb391111c7b33855eeee7e7f": {
+      "article_id": "google-deepmind-36afd670",
+      "first_seen_at": "2026-12-27T19:51:35.320826Z",
+      "published_at": "2026-12-27T14:50:31Z",
+      "source": "google-deepmind",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
+    },
     "url:62e772e6623036cbd95f9284b4d1153d7fe6a111b9271ece9ae203b64f8d34b8": {
       "article_id": "microsoft-ai-f89e7814",
       "first_seen_at": "2026-10-30T10:08:04.020084Z",

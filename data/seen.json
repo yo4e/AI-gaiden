@@ -1370,6 +1370,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/introducing-images-2-6"
     },
+    "url:2962f1a0774c099d51eb5fc6b880f252fc90aaf34aebdd73c380dbfb1f3943b5": {
+      "article_id": "google-ai-979dda73",
+      "first_seen_at": "2026-12-29T00:13:16.772467Z",
+      "published_at": "2026-12-28T16:00:00Z",
+      "source": "google-ai",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027"
+    },
     "url:297804c941d40c1c012f72d70b2a5da4ea9afbf66e2acce5afbdc0f93fcf8ee8": {
       "article_id": "openai-news-b912105b",
       "first_seen_at": "2026-12-15T23:18:27.893085Z",
@@ -3358,6 +3365,13 @@
       "published_at": "2026-09-28T16:15:46Z",
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/build-real-time-voice-applications-with-vllm-omni-on-sagemaker-ai-part-1"
+    },
+    "url:5a65675dce8cfc5e80bd32b31d9f73d4c9a38cf8230af265340b65a14c9effdb": {
+      "article_id": "aws-machine-learning-c5ab926c",
+      "first_seen_at": "2026-12-29T00:13:16.772467Z",
+      "published_at": "2026-12-28T17:08:11Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview"
     },
     "url:5a90caffb2c87d2e6e8eb5c3f6e99436fe1d4b1da4789f4c2ad70b79f5a9dd5d": {
       "article_id": "hugging-face-faa5aa3f",
@@ -5743,6 +5757,13 @@
       "source": "github-ai-ml",
       "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day"
     },
+    "url:9d21573280f4457b3c9aa10fa5cdf0aa982a9ed78bc10f3a0be796fd8db38459": {
+      "article_id": "aws-machine-learning-fa1e9013",
+      "first_seen_at": "2026-12-29T00:13:16.772467Z",
+      "published_at": "2026-12-28T18:05:17Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore"
+    },
     "url:9d9823e93f22dcd61429d201f04c2608fbd34daff3296a2ba580357cd9a4a51c": {
       "article_id": "openai-news-63954794",
       "first_seen_at": "2026-12-09T01:20:09.241604Z",
@@ -7490,6 +7511,13 @@
       "published_at": "2026-10-13T14:25:00Z",
       "source": "mlcommons",
       "url": "https://mlcommons.org/2026/10/open-submissions-endpoints-v1-0"
+    },
+    "url:c84e675bae6bdab66b196d865d2ddae05533160fa031979b87d0e47aa7bbeb6f": {
+      "article_id": "github-ai-ml-e82828e7",
+      "first_seen_at": "2026-12-29T00:13:16.772467Z",
+      "published_at": "2026-12-28T16:00:00Z",
+      "source": "github-ai-ml",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack"
     },
     "url:c86dc9c84cf7f4909bc18a7951e0d08b15972600adc0faf2b0a3d22ca875869e": {
       "article_id": "hugging-face-4e8692e1",
@@ -9600,6 +9628,13 @@
       "published_at": "2026-10-06T06:44:39Z",
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/tiiuae/falcon-emirati"
+    },
+    "url:fe812e200199a8362d1970f353f04a0e575f2832ca1b5fc0889aca0597e653d6": {
+      "article_id": "aws-machine-learning-9e1defd1",
+      "first_seen_at": "2026-12-29T00:13:16.772467Z",
+      "published_at": "2026-12-28T16:30:45Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock"
     },
     "url:feb2718171ef695108386d5d5e4f8730b52d981bac741e8cfc1fa7e9849dab9e": {
       "article_id": "aws-machine-learning-76836f4e",

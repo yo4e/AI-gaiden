@@ -1293,6 +1293,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/from-data-to-decisions-conversational-supply-chain-intelligence-with-amazon-quick-and-amazon-bedrock-agentcore"
     },
+    "url:28015d09f173a95ce09d2edda6761bf0e38a7d58fada7b8f0978d2e2eb781b34": {
+      "article_id": "langchain-releases-7b6ba795",
+      "first_seen_at": "2026-12-29T11:11:58.886803Z",
+      "published_at": "2026-12-29T02:04:11Z",
+      "source": "langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8"
+    },
     "url:280bf64dcca75cee1131d5bb93c25f96667780da531e337a02f3b047e97fb8cc": {
       "article_id": "hugging-face-443ffaa3",
       "first_seen_at": "2026-09-24T19:14:22.068281Z",

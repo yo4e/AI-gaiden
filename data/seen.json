@@ -1936,6 +1936,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/how-the-world-is-putting-chatgpt-to-work"
     },
+    "url:376c6c9453f30ec9fc66d988129abd2c03aef16989341aa2e70fba0625f6df08": {
+      "article_id": "github-ai-ml-8ecb33df",
+      "first_seen_at": "2026-12-29T21:51:26.943850Z",
+      "published_at": "2026-12-29T16:00:00Z",
+      "source": "github-ai-ml",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong"
+    },
     "url:3784d7aba9718af9aa1923cc7e21d6332b37aba7cf0db2607f02e2b6f30a7e79": {
       "article_id": "openai-news-d2171322",
       "first_seen_at": "2026-09-06T17:37:38.378086Z",
@@ -3106,6 +3113,13 @@
       "published_at": "2026-10-29T14:45:00Z",
       "source": "mlcommons",
       "url": "https://mlcommons.org/2026/10/ailuminate-safety-1-2-1-and-jailbreak-1-1"
+    },
+    "url:53b74e514f92212dc748d551152b36e0d2fd16d76c831ea64e1956628dd46165": {
+      "article_id": "aws-machine-learning-e2aaa717",
+      "first_seen_at": "2026-12-29T21:51:26.943850Z",
+      "published_at": "2026-12-29T16:52:04Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room"
     },
     "url:53d809d7420a3923e8bad7c3bd224d7d2c9da9cb37fe0d761411713f6da0b90e": {
       "article_id": "openai-news-ecbcc299",
@@ -7833,6 +7847,13 @@
       "source": "hugging-face",
       "url": "https://huggingface.co/blog/phonon-15-languages"
     },
+    "url:cfa353ab78cfbcc42a2257a4530f4e6761457448f90e6b307da737b19a6d1873": {
+      "article_id": "google-ai-55eb8cd9",
+      "first_seen_at": "2026-12-29T21:51:26.943850Z",
+      "published_at": "2026-12-29T15:00:00Z",
+      "source": "google-ai",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026"
+    },
     "url:d07834eb3d561c9210d3e3314faa5df7893738c66f1541e095ef4fcc465a8bfc": {
       "article_id": "openai-news-e2d483ea",
       "first_seen_at": "2026-12-10T18:24:26.997537Z",
@@ -8560,6 +8581,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock"
     },
+    "url:e305072f15d9569e80581765e2cb06da6fa94a9bd5a4b7a4b41b2de2636a3b46": {
+      "article_id": "aws-machine-learning-10c1cb0a",
+      "first_seen_at": "2026-12-29T21:51:26.943850Z",
+      "published_at": "2026-12-29T16:50:05Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore"
+    },
     "url:e33f5124da4a462874f07dcf5c7e33b840c36d61f8d49129c2dd70fefa2b049b": {
       "article_id": "aws-machine-learning-44215391",
       "first_seen_at": "2026-10-14T19:27:31.987048Z",
@@ -8678,6 +8706,13 @@
       "published_at": "2026-08-07T15:20:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/responding-next-frontier-critical-cyber-capabilities"
+    },
+    "url:e69ef195ac7c92080dfb1493096cdb161f5fed97473bb80415a9151f8895a391": {
+      "article_id": "google-ai-1cb164dd",
+      "first_seen_at": "2026-12-29T21:51:26.943850Z",
+      "published_at": "2026-12-29T15:00:00Z",
+      "source": "google-ai",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026"
     },
     "url:e71c780b6d875f94ab9ec400f88212626c8d9478b4bd58ce9a1bd39accb602b1": {
       "article_id": "aws-machine-learning-17cda2b8",

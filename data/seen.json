@@ -4141,6 +4141,13 @@
       "source": "mlcommons",
       "url": "https://mlcommons.org/2026/12/fine-tuning-llama-10-kw-rack"
     },
+    "url:6e70aac713bf980f6c4be445ea5f3d3b7fbf18c4f78ed67b5d49fe9a7e341b5a": {
+      "article_id": "aws-machine-learning-e3406a20",
+      "first_seen_at": "2026-12-30T21:28:05.500748Z",
+      "published_at": "2026-12-30T19:26:23Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore"
+    },
     "url:6e720a665ec56d087e1ee86924c5959bb16e8bee84b3fa1eca18044464737fa5": {
       "article_id": "openai-news-98cfbbe4",
       "first_seen_at": "2026-12-09T01:20:09.241604Z",
@@ -4454,6 +4461,13 @@
       "published_at": "2026-09-08T09:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/teen-development-research-grants"
+    },
+    "url:79d711bb4ae6711515fc7cf72a1166e40a26c49fa49e1b62e6048f01d4956c7a": {
+      "article_id": "aws-machine-learning-c1e91d20",
+      "first_seen_at": "2026-12-30T21:28:05.500748Z",
+      "published_at": "2026-12-30T16:32:47Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick"
     },
     "url:7a00acf92df0c96e97506b3bcbe8a85093a78e23b6fa651307e399c37ab92a3e": {
       "article_id": "google-ai-ddd4d290",
@@ -4838,6 +4852,13 @@
       "published_at": "2026-08-26T10:00:00Z",
       "source": "openai-news",
       "url": "https://openai.com/index/learning-never-stops"
+    },
+    "url:832e0f2060f0ee0d38fe6c313721054d3ab0c25fcb23a2ffd374e911cc66238d": {
+      "article_id": "github-ai-ml-763c2032",
+      "first_seen_at": "2026-12-30T21:28:05.500748Z",
+      "published_at": "2026-12-30T16:00:00Z",
+      "source": "github-ai-ml",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026"
     },
     "url:833e9419a34f8836dc9d75020b228e7e76dd99c1c482fbba6af088c9a08dec28": {
       "article_id": "openai-news-522a635d",
@@ -8888,6 +8909,13 @@
       "published_at": "2026-12-03T17:02:17Z",
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0"
+    },
+    "url:ecb7c70eb7b62725f9b634af4a85494878629f33b3fdb9ca67c4b5933cfa4ae4": {
+      "article_id": "aws-machine-learning-fdc9dd67",
+      "first_seen_at": "2026-12-30T21:28:05.500748Z",
+      "published_at": "2026-12-30T16:30:52Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru"
     },
     "url:ecd295cd80fbdb5f0bdd3a6049720c3cb955c7794916b348e1fbc196d4c17c77": {
       "article_id": "aws-machine-learning-964f44d0",

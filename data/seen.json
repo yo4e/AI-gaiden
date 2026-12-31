@@ -4315,6 +4315,13 @@
       "source": "aws-machine-learning",
       "url": "https://aws.amazon.com/blogs/machine-learning/uplifting-conversion-across-the-acquisition-funnel-with-personalization-using-contextual-bandits-on-aws"
     },
+    "url:7383b16ce4cbe0b32e7ad2a5545b2ae00ba00246433943f4fef29e0ec357fe28": {
+      "article_id": "aws-machine-learning-ebdc4043",
+      "first_seen_at": "2026-12-31T11:08:55.316729Z",
+      "published_at": "2026-12-30T23:30:18Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters"
+    },
     "url:740c5733ca5094b5da389e6d6bcbd2c2cbf7d5019cc80b0e74b6424261c1132e": {
       "article_id": "ollama-releases-7b7bc460",
       "first_seen_at": "2026-10-28T09:46:47.149690Z",

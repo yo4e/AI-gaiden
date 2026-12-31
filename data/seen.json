@@ -2403,6 +2403,13 @@
       "source": "langchain-releases",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.7.0"
     },
+    "url:40c085c69cc0605bf7cbe3a53d0f98c20efc46d2cfede168eb9b9538931c2a3b": {
+      "article_id": "aws-machine-learning-2b9d3920",
+      "first_seen_at": "2026-12-31T21:26:25.122292Z",
+      "published_at": "2026-12-31T17:56:15Z",
+      "source": "aws-machine-learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform"
+    },
     "url:41131ac1902ed4f3ac246dc93adac766ba983c9189403431163efadfa590f4b2": {
       "article_id": "apple-ml-research-fc8969f2",
       "first_seen_at": "2026-09-17T08:43:50.565657Z",
@@ -5820,6 +5827,13 @@
       "source": "openai-news",
       "url": "https://openai.com/index/millennium-expands-openai-access"
     },
+    "url:9dc4a98bb97b909ecc81ef4b56056f1561564031a86c87a7124d55c8f480a886": {
+      "article_id": "llama-cpp-releases-b3474cf3",
+      "first_seen_at": "2026-12-31T21:26:25.122292Z",
+      "published_at": "2026-12-31T14:33:09Z",
+      "source": "llama-cpp-releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0"
+    },
     "url:9dccbf755eee5d2d6d841d2cb2563c30f29074d586c2ff8599d178121c47a766": {
       "article_id": "llama-cpp-releases-94b4f60f",
       "first_seen_at": "2026-11-04T21:21:28.109238Z",
@@ -7175,6 +7189,13 @@
       "published_at": "2026-10-02T00:00:00Z",
       "source": "apple-ml-research",
       "url": "https://machinelearning.apple.com/research/language-discrimination-multilingual-learning"
+    },
+    "url:bd9980bea6647d2dc4f8e89d2c244bc84f14c5ba1382e4b41b59e29afd65ebc0": {
+      "article_id": "hugging-face-a47ec700",
+      "first_seen_at": "2026-12-31T21:26:25.122292Z",
+      "published_at": "2026-12-30T00:00:00Z",
+      "source": "hugging-face",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery"
     },
     "url:be319d98e9e8716242c5d15539cea92b423bafdb060c07988b9a1d8e742b614e": {
       "article_id": "aws-machine-learning-e992eb44",
